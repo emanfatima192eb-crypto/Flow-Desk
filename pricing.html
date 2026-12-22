@@ -11,101 +11,108 @@
 <body class="bg-white">
 
 <header class="w-full bg-white">
+    <nav class="max-w-7xl mx-auto px-4 py-5 flex flex-wrap items-center justify-between gap-5">
 
-    <nav class="max-w-7xl mx-auto px-2 py-5 flex flex-nowrap items-center justify-between">
+        <div class="flex items-center gap-8">
 
-        <!-- Logo and Menu -->
-        <div class="flex items-center gap-12">
-
-            <!-- Logo -->
-            <a href="#" class="flex items-center gap-2 text-2xl font-bold text-black">
-
-             <img src="./Images/favicon-512.png" alt="favicon-512" class="w-10 h-10 object-contain">
-
+            <a href="./index.html" class="flex items-center gap-2 text-2xl font-bold text-black">
+                <img src="./Images/favicon-512.png" alt="" class="w-10 h-10 object-contain">
                 <span>FlowDesk</span>
-
             </a>
 
-            <!-- Menu -->
-            <ul class="flex items-center gap-12 mr-6 text-gray-500 font-medium">
-
+            <ul class="flex flex-wrap items-center gap-6 text-gray-500 font-medium">
                 <li>
                     <span class="cursor-default">Features</span>
                 </li>
 
                 <li>
-                    <span class="cursor-default">How it works</span>
-                </li>
+    <a href="./how-it-works.html" class="hover:text-blue-600">
+        How it works
+    </a>
+</li>
 
                 <li>
-                    <a href="./pricing.html" class="text-blue-600 font-semibold">
+                    <a href="./pricing.html" class="text-blue-600 font-semibold" aria-current="page">
                         Pricing
                     </a>
                 </li>
-
+                                                  
                 <li>
                     <span class="cursor-default">FAQ</span>
                 </li>
-
             </ul>
 
         </div>
 
-        <!-- Buttons -->
-        <div class="flex flex-nowrap items-center gap-4 shrink-0">
+        <div class="flex items-center gap-4">
 
-            <span class="border border-gray-300 rounded-lg px-5 py-2 text-gray-900 cursor-default">
-                Sign In
-            </span>
-
-            <span class="bg-blue-600 text-white rounded-lg px-6 py-3 cursor-default">
+            <button type="button" class="border border-gray-300 rounded-lg px-5 py-2 text-gray-900 hover:bg-gray-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
+    Sign In
+</button>
+            <a href="#plans" class="bg-blue-600 text-white rounded-lg px-6 py-3 hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
                 Get started free
-            </span>
+            </a>
 
         </div>
 
     </nav>
 
-    <!-- Navbar Bottom Line -->
     <div class="max-w-7xl mx-auto mt-3 h-px bg-gray-200"></div>
-
 </header>
-        
 
-<section class="text-center mt-12">
+
+<main>
+
+<section class="text-center mt-12 px-4">
 
     <h1 class="text-4xl font-bold text-black">
-        Simple plans for every time
+        Simple plans for every team
     </h1>
 
     <p class="text-gray-500 text-sm mt-3">
         Start free. Upgrade when your team grows.
     </p>
 
+    <!-- Billing Toggle -->
+
     <div class="flex items-center justify-center mt-8">
 
-     <span class="bg-gray-100 text-blue-600 text-xs font-semibold px-8 py-3 rounded-full">
+        <div class="flex items-center gap-2 bg-gray-100 p-2 rounded-full">
 
-            <span class="text-gray-800 font-medium cursor-default">
+            <button
+                type="button"
+                id="monthlyBtn"
+                aria-pressed="true"
+                class="bg-white text-blue-600 text-xs font-semibold px-6 py-3 rounded-full shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
+
                 Monthly
-            </span>
 
-            <span class="text-gray-800 font-medium cursor-default">
-                Yearly <span class="text-gray-600">- Save 20%</span>
-            </span>
+            </button>
+
+            <button
+                type="button"
+                id="yearlyBtn"
+                aria-pressed="false"
+                class="text-gray-800 text-xs font-semibold px-6 py-3 rounded-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
+
+                Yearly <span class="text-green-600">- Save 20%</span>
+
+            </button>
 
         </div>
 
     </div>
-
+             
 </section>
- 
-       
-<section class="max-w-7xl mx-auto px-6 mt-12 pb-16">
 
-    <div class="grid grid-cols-3 gap-6">
 
+<!-- Pricing Cards -->
+
+<section id="plans" class="max-w-7xl mx-auto px-4 mt-12 pb-16 scroll-mt-8">
+
+<div class="grid grid-cols-3 gap-6">
         <!-- Starter Card -->
+
         <div class="bg-white border border-gray-200 rounded-2xl p-8 transition-all duration-300 hover:border-blue-600 hover:shadow-xl group">
 
             <h2 class="text-xl font-bold text-black">Starter</h2>
@@ -119,105 +126,289 @@
                 <span class="text-sm text-gray-500">forever</span>
             </div>
 
-            
+            <button type="button"
+                class="w-full border border-gray-300 rounded-lg py-3 mt-6 text-black font-semibold transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600 focus-visible:bg-blue-600 focus-visible:text-white focus-visible:border-blue-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
 
-            <button class="w-full border border-gray-300 rounded-lg py-3 mt-6 text-black font-semibold transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600">
                 Start
+
             </button>
 
             <div class="h-px bg-gray-200 mt-7 mb-6"></div>
 
             <div class="space-y-4 text-sm text-gray-600">
-
                 <p><span class="text-green-600 font-bold mr-2">✓</span> Up to 5 members</p>
                 <p><span class="text-green-600 font-bold mr-2">✓</span> 3 projects</p>
                 <p><span class="text-green-600 font-bold mr-2">✓</span> Kanban board</p>
                 <p><span class="text-green-600 font-bold mr-2">✓</span> 1GB storage</p>
-
             </div>
+
         </div>
 
 
-        <!-- Professional Card -->
+        <!-- Team Card -->
+
         <div class="bg-white border border-gray-200 rounded-2xl p-8 transition-all duration-300 hover:border-blue-600 hover:shadow-xl group">
 
-          
- 
-<div class="flex items-center justify-between">
+            <div class="flex items-center justify-between">
 
-    <h2 class="text-xl font-bold text-black">
-        Team
-    </h2>
+                <h2 class="text-xl font-bold text-black">
+                    Team
+                </h2>
 
-    <span class="bg-gray-100 text-blue-600 text-xs font-semibold px-3 py-1 rounded-full">
-        Most popular
-    </span>
+                <span class="bg-gray-100 text-blue-600 text-xs font-semibold px-3 py-1 rounded-full">
+                    Most popular
+                </span>
 
-</div>
-     
+            </div>
 
             <p class="text-sm text-gray-500 mt-2">
-                For growing teams that skip evey week
+                For growing teams that collaborate every week
             </p>
 
             <div class="mt-6">
-                <span class="text-4xl font-bold text-black">$12</span>
+                <span id="teamPrice" class="text-4xl font-bold text-black">$12</span>
                 <span class="text-sm text-gray-500">Per user/month</span>
             </div>
 
+            <button type="button"
+                class="w-full border border-gray-300 rounded-lg py-3 mt-6 text-black font-semibold transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600 focus-visible:bg-blue-600 focus-visible:text-white focus-visible:border-blue-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
 
-            <button class="w-full border border-gray-300 rounded-lg py-3 mt-6 text-black font-semibold transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600">
                 Start 14-day trial
+
             </button>
 
             <div class="h-px bg-gray-200 mt-7 mb-6"></div>
 
             <div class="space-y-4 text-sm text-gray-600">
-
                 <p><span class="text-green-600 font-bold mr-2">✓</span> Up to 50 members</p>
                 <p><span class="text-green-600 font-bold mr-2">✓</span> Unlimited projects</p>
                 <p><span class="text-green-600 font-bold mr-2">✓</span> Roles and permissions</p>
                 <p><span class="text-green-600 font-bold mr-2">✓</span> 50GB storage</p>
-
             </div>
+
         </div>
 
 
         <!-- Business Card -->
+
         <div class="bg-white border border-gray-200 rounded-2xl p-8 transition-all duration-300 hover:border-blue-600 hover:shadow-xl group">
 
-            <h2 class="text-xl font-bold text-black">Business</h2>
+            <h2 class="text-xl font-bold text-black">
+                Business
+            </h2>
 
             <p class="text-sm text-gray-500 mt-2">
                 For companies with many teams
             </p>
 
             <div class="mt-6">
-                <span class="text-4xl font-bold text-black">$25</span>
+                <span id="businessPrice" class="text-4xl font-bold text-black">$25</span>
                 <span class="text-sm text-gray-500">Per user/month</span>
             </div>
 
-            
+            <button type="button"
+                class="w-full border border-gray-300 rounded-lg py-3 mt-6 text-black font-semibold transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600 focus-visible:bg-blue-600 focus-visible:text-white focus-visible:border-blue-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
 
-            <button class="w-full border border-gray-300 rounded-lg py-3 mt-6 text-black font-semibold transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white group-hover:border-blue-600">
                 Contact sales
+
             </button>
 
             <div class="h-px bg-gray-200 mt-7 mb-6"></div>
 
             <div class="space-y-4 text-sm text-gray-600">
-
                 <p><span class="text-green-600 font-bold mr-2">✓</span> Unlimited members</p>
                 <p><span class="text-green-600 font-bold mr-2">✓</span> Audit log</p>
                 <p><span class="text-green-600 font-bold mr-2">✓</span> Priority support</p>
-                <p><span class="text-green-600 font-bold mr-2">✓</span> 50GB storage</p>
-
+                <p><span class="text-green-600 font-bold mr-2">✓</span> 500GB storage</p>
             </div>
+
         </div>
 
     </div>
 
 </section>
-              
+
+
+<!-- Compare Plans -->
+
+<section class="max-w-7xl mx-auto px-4 mt-10 pb-16">
+
+    <h2 class="text-3xl md:text-4xl font-bold text-black mb-6">
+        Compare plans
+    </h2>
+
+    <div class="overflow-x-auto">
+
+        <table class="w-full min-w-[700px] border-collapse text-sm text-left">
+
+            <thead>
+                <tr class="bg-gray-100">
+                    <th class="border border-gray-300 px-5 py-4">Features</th>
+                    <th class="border border-gray-300 px-5 py-4">Starter</th>
+                    <th class="border border-gray-300 px-5 py-4">Team</th>
+                    <th class="border border-gray-300 px-5 py-4">Business</th>
+                </tr>
+            </thead>
+
+           
+<tbody class="text-gray-600">
+
+    <tr class="hover:bg-gray-100 transition-colors duration-200">
+        <td class="border border-gray-300 text-black px-5 py-4 font-semibold">Members</td>
+        <td class="border border-gray-300 px-5 py-4">Up to 5</td>
+        <td class="border border-gray-300 px-5 py-4">Up to 50</td>
+        <td class="border border-gray-300 px-5 py-4">Unlimited</td>
+    </tr>
+
+    <tr class="hover:bg-gray-100 transition-colors duration-200">
+        <td class="border border-gray-300 text-black px-5 py-4 font-semibold">Projects</td>
+        <td class="border border-gray-300 px-5 py-4">3</td>
+        <td class="border border-gray-300 px-5 py-4">Unlimited</td>
+        <td class="border border-gray-300 px-5 py-4">Unlimited</td>
+    </tr>
+
+    <tr class="hover:bg-gray-100 transition-colors duration-200">
+        <td class="border border-gray-300 text-black px-5 py-4 font-semibold">Kanban boards</td>
+        <td class="border border-gray-300 px-5 py-4">Yes</td>
+        <td class="border border-gray-300 px-5 py-4">Yes</td>
+        <td class="border border-gray-300 px-5 py-4">Yes</td>
+    </tr>
+
+    <tr class="hover:bg-gray-100 transition-colors duration-200">
+        <td class="border border-gray-300 text-black px-5 py-4 font-semibold">File storage</td>
+        <td class="border border-gray-300 px-5 py-4">1GB</td>
+        <td class="border border-gray-300 px-5 py-4">50GB</td>
+        <td class="border border-gray-300 px-5 py-4">500GB</td>
+    </tr>
+
+    <tr class="hover:bg-gray-100 transition-colors duration-200">
+        <td class="border border-gray-300 text-black px-5 py-4 font-semibold">Roles and permissions</td>
+        <td class="border border-gray-300 px-5 py-4">_</td>
+        <td class="border border-gray-300 px-5 py-4">Yes</td>
+        <td class="border border-gray-300 px-5 py-4">Yes</td>
+    </tr>
+
+    <tr class="hover:bg-gray-100 transition-colors duration-200">
+        <td class="border border-gray-300 text-black px-5 py-4 font-semibold">Priority support</td>
+        <td class="border border-gray-300 px-5 py-4">_</td>
+        <td class="border border-gray-300 px-5 py-4">_</td>
+        <td class="border border-gray-300 px-5 py-4">Yes</td>
+    </tr>
+
+</tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<script>
+
+    const monthlyBtn = document.getElementById("monthlyBtn");
+    const yearlyBtn = document.getElementById("yearlyBtn");
+
+    const teamPrice = document.getElementById("teamPrice");
+    const businessPrice = document.getElementById("businessPrice");
+
+    monthlyBtn.addEventListener("click", function () {
+
+        teamPrice.textContent = "$12";
+        businessPrice.textContent = "$25";
+
+        monthlyBtn.classList.add("bg-white", "text-blue-600", "shadow-sm");
+        monthlyBtn.classList.remove("text-gray-800");
+
+        yearlyBtn.classList.remove("bg-white", "text-blue-600", "shadow-sm");
+        yearlyBtn.classList.add("text-gray-800");
+
+        monthlyBtn.setAttribute("aria-pressed", "true");
+        yearlyBtn.setAttribute("aria-pressed", "false");
+
+    });
+
+    yearlyBtn.addEventListener("click", function () {
+
+        teamPrice.textContent = "$9.60";
+        businessPrice.textContent = "$20";
+
+        yearlyBtn.classList.add("bg-white", "text-blue-600", "shadow-sm");
+        yearlyBtn.classList.remove("text-gray-800");
+
+        monthlyBtn.classList.remove("bg-white", "text-blue-600", "shadow-sm");
+        monthlyBtn.classList.add("text-gray-800");
+
+        yearlyBtn.setAttribute("aria-pressed", "true");
+        monthlyBtn.setAttribute("aria-pressed", "false");
+
+    });
+
+</script>
+
+<!-- Footer Section -->
+<div class="w-full bg-slate-900 p-10">
+
+    <div class="grid grid-cols-4 gap-8">
+
+        <!-- Product -->
+        <div>
+            <h3 class="text-base font-bold text-white">Product</h3>
+            <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                <li><a href="#" class="hover:text-white">Features</a></li>
+                <li><a href="./pricing.html" class="hover:text-white">Pricing</a></li>
+                <li><a href="#" class="hover:text-white">Changelog</a></li>
+                <li><a href="#" class="hover:text-white">Roadmap</a></li>
+            </ul>
+        </div>
+
+        <!-- Company -->
+        <div>
+            <h3 class="text-base font-bold text-white">Company</h3>
+            <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                <li><a href="#" class="hover:text-white">About</a></li>
+                <li><a href="#" class="hover:text-white">Careers</a></li>
+                <li><a href="#" class="hover:text-white">Blog</a></li>
+                <li><a href="#" class="hover:text-white">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Resources -->
+        <div>
+            <h3 class="text-base font-bold text-white">Resources</h3>
+            <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                <li><a href="#" class="hover:text-white">Help center</a></li>
+                <li><a href="#" class="hover:text-white">Guides</a></li>
+                <li><a href="#" class="hover:text-white">API docs</a></li>
+                <li><a href="#" class="hover:text-white">Status</a></li>
+            </ul>
+        </div>
+
+        <!-- Legal -->
+        <div>
+            <h3 class="text-base font-bold text-white">Legal</h3>
+            <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                <li><a href="#" class="hover:text-white">Privacy</a></li>
+                <li><a href="#" class="hover:text-white">Terms</a></li>
+                <li><a href="#" class="hover:text-white">Cookies</a></li>
+                <li><a href="#" class="hover:text-white">Security</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="mt-10 pt-6 border-t border-gray-600">
+        <div class="flex items-center gap-2 text-sm text-gray-400">
+            <span class="w-5 h-5 rounded-full border border-gray-400 flex items-center justify-center text-xs">
+                ©
+            </span>
+            <p>2026 FlowDesk Training project</p>
+        </div>
+    </div>
+
+</div>
 </body>
 </html>

@@ -16,16 +16,11 @@
 
         <!-- Logo and Menu -->
         <div class="flex items-center gap-12">
-
-            <!-- Clickable Logo -->
-             <a href="#" class="flex items-center gap-2 text-2xl font-bold text-black">
-
-             <img src="./Images/favicon-512.png" alt="favicon-512" class="w-10 h-10 object-contain">
-
-                <span>FlowDesk</span>
-
-            </a>
-
+ <!-- Logo -->
+<a href="./index.html" class="flex items-center gap-2 text-2xl font-bold text-black">
+    <img src="./Images/favicon-512.png" alt="FlowDesk logo" class="w-10 h-10 object-contain">
+    <span>FlowDesk</span>
+</a>
 
             <!-- Menu -->
             <ul class="flex items-center gap-12 mr-6 text-gray-500 font-medium">
@@ -72,44 +67,56 @@
 <!-- Announcement Section -->
 <section class="max-w-7xl mx-auto px-2 pt-14">
 
-    <div class="w-72 bg-gray-100 border border-gray-300 rounded-lg px-3 py-2">
-        <p class="text-blue-600 text-xs font-medium">
-            New: Board view with drag and drop
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-12">
+
+    <!-- Left Side Content -->
+    <div class="w-1/2">
+
+        <div class="w-72 bg-gray-100 border border-gray-300 rounded-lg px-3 py-2">
+            <p class="text-blue-600 text-xs font-medium">
+                New: Board view with drag and drop
+            </p>
+        </div>
+
+        <!-- Main Heading -->
+        <h1 class="mt-8 text-4xl font-bold text-black leading-tight">
+            Plan, track and ship<br>
+            your team's work in one<br>
+            place.
+        </h1>
+
+        <!-- Description -->
+        <p class="mt-5 text-gray-500 text-base leading-relaxed">
+            FlowDesk bring tasks, boards and project progress<br>
+            together, so everyone knows what to do next.
         </p>
-    </div>
 
-    <!-- Main Heading -->
-    <h1 class="mt-8 text-4xl font-bold text-black leading-tight">
-        Plan, track and ship<br>
-        your team's work in one<br>
-        place.
-    </h1>
+        <!-- Buttons -->
+        <div class="flex items-center gap-4 mt-8">
+            <a href="#" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700">
+                Start free trial
+            </a>
 
-    <!-- Description -->
-    <p class="mt-5 text-gray-500 text-base leading-relaxed">
-        FlowDesk bring tasks, boards and project progress<br>
-        together, so everyone knows what to do next.
-    </p>
+            <a href="#" class="bg-white border border-gray-300 text-black px-6 py-3 rounded-lg font-medium hover:bg-gray-50">
+                See the app
+            </a>
+        </div>
 
-    <!-- Buttons Section -->
-    <div class="flex flex-nowrap items-center gap-4 mt-8">
-
-        <!-- Start Free Trial Button -->
-        <a href="#" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 shrink-0">
-            Start free trial
-        </a>
-
-        <!-- See the App Button -->
-        <a href="#" class="bg-white border border-gray-300 text-black px-6 py-3 rounded-lg font-medium hover:bg-gray-50 shrink-0">
-            See the app
-        </a>
+        <!-- Trial Information -->
+        <p class="mt-4 text-sm text-gray-500">
+            14-day free trial. No credit card needed.
+        </p>
 
     </div>
 
-    <!-- Trial Information -->
-    <p class="mt-4 text-sm text-gray-500">
-        14-day free trial. No credit card needed.
-    </p>
+    <!-- Right Side Image -->
+   <div class="w-1/2 flex justify-end -translate-x-6">
+    <img src="./Images/hero-board-preview@2x.png"
+         alt="FlowDesk dashboard"
+         class="w-full max-w-lg h-auto object-contain shadow-2xl rounded-xl">
+</div>
+
+</div>
 
     <!-- Login Buttons Box -->
     <div class="w-full max-w-7xl h-40 bg-gray-100 border border-gray-300 rounded-lg mt-10 flex flex-col items-center justify-center">
@@ -172,10 +179,11 @@
 
     <!-- Card 1 -->
     <div class="border border-gray-300 rounded-xl p-6 bg-white">
-            <div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center text-2xl text-blue-600">
-
-            <i class="fa-solid fa-chart-simple"></i>
-        </div>
+           <div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center">
+    <img src="./Images/board.svg"
+         alt="Board icon"
+         class="w-7 h-7 object-contain">
+</div>
 
         <h3 class="mt-5 text-lg font-bold text-black">
             Kanban boards
@@ -192,11 +200,12 @@
     <!-- Card 2 -->
     <div class="border border-gray-300 rounded-xl p-6 bg-white">
 
-                    <div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center text-2xl text-blue-600">
-
-          <i class="fa-solid fa-chart-line"></i>
-        </div>
-
+                          
+  <div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center">
+    <img src="./Images/chart-line.svg"
+         alt="Chart-line icon"
+         class="w-7 h-7 object-contain">
+</div>
         <h3 class="mt-5 text-lg font-bold text-black">
            Project tracking
         </h3>
@@ -211,10 +220,12 @@
     <!-- Card 3 -->
     <div class="border border-gray-300 rounded-xl p-6 bg-white">
 
-            <div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center text-2xl text-blue-600">
-
-            <i class="fa-solid fa-clipboard-check"></i>
-        </div>
+          
+  <div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center">
+    <img src="./Images/checklist.svg"
+         alt="Checklist icon"
+         class="w-7 h-7 object-contain">
+</div>
 
         <h3 class="mt-5 text-lg font-bold text-black">
             Task details
@@ -230,9 +241,12 @@
     <!-- Card 4 -->
 <div class="border border-gray-300 rounded-xl p-6 bg-white">
 
-    <div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center text-2xl text-blue-600">
-        <i class="fa-solid fa-magnifying-glass"></i>
-    </div>
+    
+  <div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center">
+    <img src="./Images/search.svg"
+         alt="Search icon"
+         class="w-7 h-7 object-contain">
+</div>
 
     <h3 class="mt-5 text-lg font-bold text-black">
         Quick search
@@ -248,10 +262,11 @@
 <!-- Card 5 -->
 <div class="border border-gray-300 rounded-xl p-6 bg-white">
 
-    <div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center text-2xl text-blue-600">
-       <i class="fa-solid fa-user"></i>
-    </div>
-
+  <div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center">
+    <img src="./Images/user.svg"
+         alt="User icon"
+         class="w-7 h-7 object-contain">
+</div>
     <h3 class="mt-5 text-lg font-bold text-black">
         Team roles
     </h3>
@@ -267,10 +282,11 @@
 <!-- Card 6 -->
 <div class="border border-gray-300 rounded-xl p-6 bg-white">
 
-    <div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center text-2xl text-blue-600">
-        <i class="fa-solid fa-moon"></i>
-    </div>
-
+<div class="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center">
+    <img src="./Images/moon.svg"
+         alt="Moon icon"
+         class="w-7 h-7 object-contain">
+</div>
     <h3 class="mt-5 text-lg font-bold text-black">
         Light and dark
     </h3>
@@ -282,6 +298,70 @@
     </p>
  
 </div>
+</div>
+ 
+
+<!-- Footer Section -->
+<div class="w-full bg-slate-900 p-10">
+
+    <div class="grid grid-cols-4 gap-8">
+
+        <!-- Product -->
+        <div>
+            <h3 class="text-base font-bold text-white">Product</h3>
+            <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                <li><a href="#" class="hover:text-white">Features</a></li>
+                <li><a href="./pricing.html" class="hover:text-white">Pricing</a></li>
+                <li><a href="#" class="hover:text-white">Changelog</a></li>
+                <li><a href="#" class="hover:text-white">Roadmap</a></li>
+            </ul>
+        </div>
+
+        <!-- Company -->
+        <div>
+            <h3 class="text-base font-bold text-white">Company</h3>
+            <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                <li><a href="#" class="hover:text-white">About</a></li>
+                <li><a href="#" class="hover:text-white">Careers</a></li>
+                <li><a href="#" class="hover:text-white">Blog</a></li>
+                <li><a href="#" class="hover:text-white">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Resources -->
+        <div>
+            <h3 class="text-base font-bold text-white">Resources</h3>
+            <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                <li><a href="#" class="hover:text-white">Help center</a></li>
+                <li><a href="#" class="hover:text-white">Guides</a></li>
+                <li><a href="#" class="hover:text-white">API docs</a></li>
+                <li><a href="#" class="hover:text-white">Status</a></li>
+            </ul>
+        </div>
+
+        <!-- Legal -->
+        <div>
+            <h3 class="text-base font-bold text-white">Legal</h3>
+            <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                <li><a href="#" class="hover:text-white">Privacy</a></li>
+                <li><a href="#" class="hover:text-white">Terms</a></li>
+                <li><a href="#" class="hover:text-white">Cookies</a></li>
+                <li><a href="#" class="hover:text-white">Security</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="mt-10 pt-6 border-t border-gray-600">
+        <div class="flex items-center gap-2 text-sm text-gray-400">
+            <span class="w-5 h-5 rounded-full border border-gray-400 flex items-center justify-center text-xs">
+                ©
+            </span>
+            <p>2026 FlowDesk Training project</p>
+        </div>
+    </div>
+
 </div>
 
 </body>

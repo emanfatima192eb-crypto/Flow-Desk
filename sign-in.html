@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - FlowDesk</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-white">
+
+   <main class="min-h-screen flex items-center justify-start">
+<div class="w-full max-w-md ml-28 sm:ml-60 px-5">
+            <!-- Logo -->
+            <div class="flex items-center gap-2 mb-10">
+                <img src="./Images/favicon-512.png" alt="FlowDesk Logo"
+                     class="w-9 h-9 object-contain">
+                <span class="text-2xl font-bold text-black select-none cursor-default">
+    FlowDesk
+</span>
+            </div>
+
+            <!-- Heading -->
+            <h1 class="text-3xl font-bold text-black mb-2">
+                Welcome back
+            </h1>
+
+            <p class="text-sm text-gray-500 mb-8">
+                Enter your details to sign in to your account.
+            </p>
+
+            <!-- Email -->
+            <div class="mb-5">
+                <label class="block text-base font-medium text-black mb-2">
+                    Email
+                </label>
+
+                <input type="email"
+                    placeholder="Enter your email"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 outline-none focus:border-blue-500">
+            </div>
+
+            <!-- Password Heading -->
+            <div class="flex items-center justify-between mb-2">
+
+                <label class="text-base font-medium text-black">
+                    Password
+                </label>
+
+                <a href="#" class="text-sm text-blue-600 hover:underline">
+                    Forgot password?
+                </a>
+
+            </div>
+
+            <!-- Password Input -->
+            <div class="relative mb-5">
+
+                <input id="password" type="password"
+                    placeholder="Enter your password"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 pr-12 outline-none focus:border-blue-500">
+
+                <button type="button" onclick="togglePassword()"
+                    class="absolute right-4 top-1/2 -translate-y-1/2 text-gray-500">
+
+                    <i id="eyeIcon" class="fa-solid fa-eye"></i>
+
+                </button>
+
+            </div>
+
+            <!-- Remember Me -->
+            <div class="flex items-center gap-2 mb-6">
+
+                <input type="checkbox" id="remember"
+                    class="w-4 h-4 accent-blue-600 cursor-pointer">
+
+                <label for="remember" class="text-sm text-black cursor-pointer">
+                    Remember me
+                </label>
+
+            </div>
+
+            <!-- Sign In Button -->
+            <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg mb-3">
+                Sign In
+            </button>
+
+            <!-- Preview Error State -->
+            <button class="w-full bg-white border border-gray-300 text-black font-medium py-3 rounded-lg hover:bg-gray-50">
+                Preview Error State
+            </button>
+
+            <!-- Create Account -->
+            <p class="text-center text-sm text-gray-500 mt-8">
+                No account yet?
+                <a href="#" class="text-blue-600 font-medium hover:underline">
+                    Create one
+                </a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"></script>
+
+    <script>
+        function togglePassword() {
+            const password = document.getElementById("password");
+
+            password.type = password.type === "password"
+                ? "text"
+                : "password";
+        }
+    </script>
+               
+</body> 
+</html>

@@ -10,15 +10,16 @@
 
 <body class="bg-white">
 
-   <main class="min-h-screen flex items-center justify-start">
+   <main class="min-h-screen flex items-center justify-start gap-8">
 <div class="w-full max-w-md ml-28 sm:ml-60 px-5">
             <!-- Logo -->
             <div class="flex items-center gap-2 mb-10">
-                <img src="./Images/favicon-512.png" alt="FlowDesk Logo"
-                     class="w-9 h-9 object-contain">
-                <span class="text-2xl font-bold text-black select-none cursor-default">
-    FlowDesk
-</span>
+                
+<a href="./index.html" class="flex items-center gap-2 text-2xl font-bold text-black">
+                <img src="./Images/favicon-512.png" alt="" class="w-10 h-10 object-contain">
+                <span>FlowDesk</span>
+            </a>
+
             </div>
 
             <!-- Heading -->
@@ -99,8 +100,55 @@
                     Create one
                 </a>
             </p>
+            <div class="w-[121%] ml-0 mt-10 h-px bg-gray-400"></div>
+        </div>
+        
+
+<!-- Right Blue Section -->
+
+<div class="w-[440px] min-h-[620px] ml-8 bg-blue-600 rounded-r-3xl flex flex-col items-center justify-center px-10">
+    <h2 class="text-3xl font-bold text-white text-center leading-snug mb-10">
+        Every task, every project, 
+        <br>
+        one clear board.
+    </h2>
+
+    <!-- White Task Card -->
+
+    <div class="w-full bg-white rounded-xl p-5 shadow-lg">
+
+        <div class="flex items-center justify-between mb-5">
+
+            <p class="text-xs text-gray-400">
+                FD-12 - Website redesign
+            </p>
+
+            <p class="text-xs text-gray-400">
+                Due Dec 24
+            </p>
 
         </div>
+
+        <h3 class="text-base font-semibold text-black mb-4">
+            Build Kanban drag and drop
+        </h3>
+
+        <!-- Progress Bar -->
+
+        <div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden mb-4">
+
+            <div class="w-1/2 h-full bg-blue-600 rounded-full"></div>
+
+        </div>
+
+        <p class="text-xs text-gray-500">
+            Checklist 3 of 5 done
+        </p>
+
+    </div>
+
+</div>
+
 
     </main>
 
@@ -115,6 +163,8 @@
                 : "password";
         }
     </script>
-               
-</body> 
+              
+</body>
+
+                    
 </html>

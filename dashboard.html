@@ -17,7 +17,6 @@
 
         <!-- Logo Section -->
         <div class="flex items-center justify-between mb-8">
-
             <div class="flex items-center gap-2">
                 <img src="./Images/favicon-512.png" alt="" class="w-8 h-8">
                 <span class="text-xl font-bold text-black">FlowDesk</span>
@@ -26,14 +25,11 @@
             <button type="button" class="cursor-pointer">
                 <img src="./Images/sidebar-toggle.svg" alt="Toggle Sidebar" class="w-5 h-5">
             </button>
-
         </div>
 
         <!-- Workspace Button -->
         <button type="button" class="w-full bg-white border border-gray-200 rounded-lg p-3 flex items-center justify-between mb-6 cursor-pointer">
-
             <div class="flex items-center gap-2">
-
                 <div class="w-8 h-8 bg-black rounded-md flex items-center justify-center">
                     <span class="text-white font-bold">O</span>
                 </div>
@@ -42,20 +38,18 @@
                     <p class="text-black font-semibold">Ocyber Team</p>
                     <p class="text-gray-400 text-xs">Workspace</p>
                 </div>
-
             </div>
 
             <img src="./Images/chevrons-up-down.svg" alt="" class="w-5 h-5">
-
         </button>
 
         <!-- Navigation -->
         <nav class="flex flex-col gap-2">
 
-            <button type="button" class="flex items-center gap-3 p-2 rounded-lg border border-gray-300 bg-blue-50 text-blue-600 cursor-pointer">
-                <img src="./Images/dashboard.svg" alt="" class="w-5 h-5">
-                <span>Dashboard</span>
-            </button>
+          <a href="./dashboard.html" class="flex items-center gap-3 p-2 rounded-lg border border-gray-300 bg-blue-50 text-blue-600 cursor-pointer">
+    <img src="./Images/dashboard.svg" alt="" class="w-5 h-5">
+    <span>Dashboard</span>
+</a>
 
             <button type="button" class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:border hover:border-gray-300 hover:text-blue-600 cursor-pointer">
                 <img src="./Images/board.svg" alt="" class="w-5 h-5">
@@ -126,383 +120,569 @@
 
     </aside>
 
+    <!-- Main Section -->
+    <main class="flex-1 min-w-0">
 
-    
-<!-- Main Section -->
-<main class="flex-1 min-w-0">
+        <!-- Top Navbar -->
+        <header class="w-full">
 
-    <!-- Top Navbar -->
-    <header class="w-full">
+            <div class="flex items-center gap-6 py-3">
 
-        <div class="flex items-center gap-6 py-3">
+                <!-- Left Side -->
+                <div class="flex items-center gap-2 shrink-0">
 
-            <!-- Left Side -->
-            <div class="flex items-center gap-2 shrink-0">
+                    <span class="text-gray-500 font-medium cursor-default">
+                        Ocyber Team
+                    </span>
 
-                <span class="text-gray-500 font-medium cursor-default">
-                    Ocyber Team
-                </span>
+                    <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4">
+<span id="pageTitle" class="text-black font-semibold cursor-default">
+    Dashboard
+</span>
+                </div>
 
-                <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4">
+                <!-- Right Side -->
+                <div class="flex items-center gap-2 ml-auto">
 
-                <span class="text-black font-semibold cursor-default">
-                    Dashboard
-                </span>
+                    <!-- Search Input -->
+                    <div class="flex items-center gap-2 border border-gray-400 rounded-lg bg-white px-3 py-2 w-72">
 
-            </div>
+                        <img src="./Images/search.svg" alt="" class="w-5 h-5 shrink-0">
 
-            <!-- Right Side -->
-            <div class="flex items-center gap-2 ml-auto">
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Search tasks and project"
+                            class="w-full min-w-0 outline-none text-sm text-gray-700 placeholder:text-gray-400 bg-transparent"
+                        >
 
-                <!-- Search Input -->
-                <div class="flex items-center gap-2 border border-gray-400 rounded-lg bg-white px-3 py-2 w-72">
+                        <button
+                            type="button"
+                            onclick="document.getElementById('searchInput').focus()"
+                            class="border border-gray-300 rounded px-2 py-1 text-xs text-gray-500 whitespace-nowrap cursor-pointer">
+                            Ctrl K
+                        </button>
 
-                    <img src="./Images/search.svg" alt="" class="w-5 h-5 shrink-0">
+                    </div>
 
-                    <input
-                        type="text"
-                        id="searchInput"
-                        placeholder="Search tasks and project"
-                        class="w-full min-w-0 outline-none text-sm text-gray-700 placeholder:text-gray-400 bg-transparent"
-                    >
+                    <!-- Notification Button -->
+                    <button type="button" class="relative border border-gray-300 bg-white rounded-lg p-2 cursor-pointer">
 
-                    <button type="button"
-                        onclick="document.getElementById('searchInput').focus()"
-                        class="border border-gray-300 rounded px-2 py-1 text-xs text-gray-500 whitespace-nowrap cursor-pointer">
-                        Ctrl K
+                        <img src="./Images/bell.svg" alt="Notifications" class="w-5 h-5">
+
+                        <span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
+
+                    </button>
+
+                    <!-- Moon Button -->
+                    <button
+                        type="button"
+                        onclick="document.body.classList.toggle('dark')"
+                        class="border border-gray-300 bg-white rounded-lg p-2 cursor-pointer">
+
+                        <img src="./Images/moon.svg" alt="Dark mode" class="w-5 h-5">
+
+                    </button>
+
+                    <!-- Profile Button -->
+                    <button type="button" class="w-9 h-9 bg-gray-200 rounded-full flex items-center justify-center shrink-0 cursor-pointer">
+
+                        <span class="text-blue-600 font-semibold text-sm">
+                            AK
+                        </span>
+
                     </button>
 
                 </div>
 
-                <!-- Notification Button -->
-                <button type="button"
-                    class="relative border border-gray-300 bg-white rounded-lg p-2 cursor-pointer">
-
-                    <img src="./Images/bell.svg" alt="Notifications" class="w-5 h-5">
-
-                    <span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
-
-                </button>
-
-                <!-- Moon Button -->
-                <button type="button"
-                    onclick="document.body.classList.toggle('dark')"
-                    class="border border-gray-300 bg-white rounded-lg p-2 cursor-pointer">
-
-                    <img src="./Images/moon.svg" alt="Dark mode" class="w-5 h-5">
-
-                </button>
-
-                <!-- Profile Button -->
-                <button type="button"
-                    class="w-9 h-9 bg-gray-200 rounded-full flex items-center justify-center shrink-0 cursor-pointer">
-
-                    <span class="text-blue-600 font-semibold text-sm">
-                        AK
-                    </span>
-
-                </button>
-
             </div>
 
-        </div>
+            <!-- Horizontal Line -->
+            <div class="w-full border-b-2 border-gray-300"></div>
 
-        <!-- Horizontal Line -->
-        <div class="w-full border-b-2 border-gray-300"></div>
+        </header>
 
-    </header>
+        <!-- Dashboard Content -->
+        <section class="pt-8">
 
+            <!-- Welcome Section -->
+            <div class="flex items-center justify-between mb-8">
 
-    <!-- Dashboard Content -->
-    <section class="pt-8">
+                <div>
+                    <h1 class="text-2xl font-bold text-black">
+                        Good morning, Ayesha
+                    </h1>
 
-        <!-- Welcome Section -->
-        <div class="flex items-center justify-between mb-8">
-
-            <div>
-                <h1 class="text-2xl font-bold text-black">
-                    Good morning, Ayesha
-                </h1>
-
-                <p class="text-gray-500 text-sm mt-2">
-                    You have 7 tasks due this week
-                </p>
-            </div>
-
-            <!-- Action Buttons -->
-            <div class="flex items-center gap-3">
-
-                <button type="button"
-                    class="bg-white border border-gray-300 text-black font-medium px-5 py-2.5 rounded-lg hover:bg-gray-50 cursor-pointer">
-                    New Project
-                </button>
-
-                <button type="button"
-                    class="bg-blue-600 text-white font-medium px-5 py-2.5 rounded-lg hover:bg-blue-700 cursor-pointer">
-                    + Add task
-                </button>
-
-            </div>
-
-        </div>
-
-
-        <!-- Dashboard Cards -->
-        <div class="grid grid-cols-4 gap-4">
-
-            <!-- Open Tasks -->
-            <div class="bg-white border border-gray-200 rounded-xl p-5">
-
-                <div class="flex items-center justify-between">
-
-                    <p class="text-gray-500 text-sm font-medium">
-                        Open tasks
+                    <p class="text-gray-500 text-sm mt-2">
+                        You have 7 tasks due this week
                     </p>
+                </div>
 
-                    <div class="w-3 h-3 bg-blue-600 rounded-full"></div>
+                <!-- Action Buttons -->
+                <div class="flex items-center gap-3">
+
+                    <button
+                        type="button"
+                        class="bg-white border border-gray-300 text-black font-medium px-5 py-2.5 rounded-lg hover:bg-gray-50 cursor-pointer">
+                        New Project
+                    </button>
+
+                    <button
+                        type="button"
+                        class="bg-blue-600 text-white font-medium px-5 py-2.5 rounded-lg hover:bg-blue-700 cursor-pointer">
+                        + Add task
+                    </button>
 
                 </div>
 
-                <h2 class="text-3xl font-bold text-black mt-4">
-                    24
-                </h2>
-
-                <p class="text-gray-500 text-xs mt-2">
-                    6 more than last week
-                </p>
-
             </div>
 
+            <!-- Dashboard Cards -->
+            <div class="grid grid-cols-4 gap-4">
 
-            <!-- In Progress -->
-            <div class="bg-white border border-gray-200 rounded-xl p-5">
+                <!-- Open Tasks -->
+                <div class="bg-white border border-gray-200 rounded-xl p-5">
 
-                <div class="flex items-center justify-between">
+                    <div class="flex items-center justify-between">
+                        <p class="text-gray-500 text-sm font-medium">
+                            Open tasks
+                        </p>
 
-                    <p class="text-gray-500 text-sm font-medium">
-                       Due this week
+                        <div class="w-3 h-3 bg-blue-600 rounded-full"></div>
+                    </div>
+
+                    <h2 class="text-3xl font-bold text-black mt-4">
+                        24
+                    </h2>
+
+                    <p class="text-gray-500 text-xs mt-2">
+                        6 more than last week
                     </p>
-
-                    <div class="w-3 h-3 bg-orange-500 rounded-full"></div>
 
                 </div>
 
-                <h2 class="text-3xl font-bold text-black mt-4">
-                    7
-                </h2>
+                <!-- Due This Week -->
+                <div class="bg-white border border-gray-200 rounded-xl p-5">
 
-                <p class="text-gray-500 text-xs mt-2">
-                    2 due today
-                </p>
+                    <div class="flex items-center justify-between">
+                        <p class="text-gray-500 text-sm font-medium">
+                            Due this week
+                        </p>
 
-            </div>
+                        <div class="w-3 h-3 bg-orange-500 rounded-full"></div>
+                    </div>
 
+                    <h2 class="text-3xl font-bold text-black mt-4">
+                        7
+                    </h2>
 
-            <!-- Completed -->
-            <div class="bg-white border border-gray-200 rounded-xl p-5">
-
-                <div class="flex items-center justify-between">
-
-                    <p class="text-gray-500 text-sm font-medium">
-                        Completed
+                    <p class="text-gray-500 text-xs mt-2">
+                        2 due today
                     </p>
-
-                    <div class="w-3 h-3 bg-green-500 rounded-full"></div>
 
                 </div>
 
-                <h2 class="text-3xl font-bold text-black mt-4">
-                    18
-                </h2>
+                <!-- Completed -->
+                <div class="bg-white border border-gray-200 rounded-xl p-5">
 
-                <p class="text-gray-500 text-xs mt-2">
-                    This week
-                </p>
+                    <div class="flex items-center justify-between">
+                        <p class="text-gray-500 text-sm font-medium">
+                            Completed
+                        </p>
 
-            </div>
+                        <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                    </div>
 
+                    <h2 class="text-3xl font-bold text-black mt-4">
+                        18
+                    </h2>
 
-            <!-- Overdue -->
-            <div class="bg-white border border-gray-200 rounded-xl p-5">
-
-                <div class="flex items-center justify-between">
-
-                    <p class="text-gray-500 text-sm font-medium">
-                        Overdue
+                    <p class="text-gray-500 text-xs mt-2">
+                        This week
                     </p>
-
-                    <div class="w-3 h-3 bg-red-500 rounded-full"></div>
 
                 </div>
 
-                <h2 class="text-3xl font-bold text-black mt-4">
-                    3
-                </h2>
+                <!-- Overdue -->
+                <div class="bg-white border border-gray-200 rounded-xl p-5">
 
-                <p class="text-gray-500 text-xs mt-2">
-                    Needs attention
-                </p>
+                    <div class="flex items-center justify-between">
+                        <p class="text-gray-500 text-sm font-medium">
+                            Overdue
+                        </p>
+
+                        <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                    </div>
+
+                    <h2 class="text-3xl font-bold text-black mt-4">
+                        3
+                    </h2>
+
+                    <p class="text-gray-500 text-xs mt-2">
+                        Needs attention
+                    </p>
+
+                </div>
 
             </div>
 
-        </div>
-    
-<!-- My Tasks Section -->
-<div class="w-1/2 bg-white border border-gray-200 rounded-xl mt-6">
+            <!-- My Tasks and Activity Sections -->
+           <div class="flex items-start gap-4 mt-6">
 
-    <!-- My Tasks Heading -->
-    <div class="flex items-center justify-between p-5">
+                <!-- My Tasks Separate Box -->
+               <div class="w-[46%] bg-white border border-gray-200 rounded-xl">
+                    <!-- My Tasks Heading -->
+                    <div class="flex items-center justify-between p-5">
 
-        <h2 class="text-lg font-bold text-black">
-            My tasks
+                        <h2 class="text-lg font-bold text-black">
+                            My tasks
+                        </h2>
+
+                        <a href="#" class="text-blue-600 text-sm font-medium">
+                            View board
+                        </a>
+
+                    </div>
+
+                    <!-- Grey Line -->
+                    <div class="border-b border-gray-200"></div>
+
+                    <!-- Task 1 -->
+                    <div class="w-full flex items-center gap-3 p-4 border-b border-gray-200 hover:bg-gray-50">
+
+                        <input type="checkbox" class="w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
+
+                        <div class="flex-1 min-w-0">
+                            <p class="text-black text-sm font-semibold">
+                                Build Kanban drag and drop
+                            </p>
+
+                            <p class="text-gray-400 text-xs mt-1">
+                                Website redesign
+                            </p>
+                        </div>
+
+                        <span class="w-3 h-3 bg-red-500 rounded-full shrink-0"></span>
+                        <span class="text-black text-sm font-medium">High</span>
+                        <span class="text-gray-400 text-sm">Today</span>
+
+                        <img src="./Images/chevron-left.svg" alt="" class="w-4 h-4">
+
+                    </div>
+
+                    <!-- Task 2 -->
+                    <div class="w-full flex items-center gap-3 p-4 border-b border-gray-200 hover:bg-gray-50">
+
+                        <input type="checkbox" class="w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
+
+                        <div class="flex-1 min-w-0">
+                            <p class="text-black text-sm font-semibold">
+                                Create login page
+                            </p>
+
+                            <p class="text-gray-400 text-xs mt-1">
+                                Website redesign
+                            </p>
+                        </div>
+
+                        <span class="w-3 h-3 bg-red-500 rounded-full shrink-0"></span>
+                        <span class="text-black text-sm font-medium">High</span>
+                        <span class="text-gray-400 text-sm">Today</span>
+
+                        <img src="./Images/chevron-left.svg" alt="" class="w-4 h-4">
+
+                    </div>
+
+                    <!-- Task 3 -->
+                    <div class="w-full flex items-center gap-3 p-4 border-b border-gray-200 hover:bg-gray-50">
+
+                        <input type="checkbox" class="w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
+
+                        <div class="flex-1 min-w-0">
+                            <p class="text-black text-sm font-semibold">
+                                Update mobile layout
+                            </p>
+
+                            <p class="text-gray-400 text-xs mt-1">
+                                Mobile app
+                            </p>
+                        </div>
+
+                        <span class="w-2.5 h-2.5 bg-orange-500 rounded-full shrink-0"></span>
+                        <span class="text-black text-sm font-medium">Medium</span>
+                        <span class="text-gray-400 text-sm">Today</span>
+
+                        <img src="./Images/chevron-left.svg" alt="" class="w-4 h-4">
+
+                    </div>
+
+                    <!-- Task 4 -->
+                    <div class="w-full flex items-center gap-3 p-4 border-b border-gray-200 hover:bg-gray-50">
+
+                        <input type="checkbox" class="w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
+
+                        <div class="flex-1 min-w-0">
+                            <p class="text-black text-sm font-semibold">
+                                Design dashboard
+                            </p>
+
+                            <p class="text-gray-400 text-xs mt-1">
+                                Website redesign
+                            </p>
+                        </div>
+
+                        <span class="w-2.5 h-2.5 bg-blue-600 rounded-full shrink-0"></span>
+                        <span class="text-black text-sm font-medium">Medium</span>
+                        <span class="text-gray-400 text-sm">Today</span>
+
+                        <img src="./Images/chevron-left.svg" alt="" class="w-4 h-4">
+
+                    </div>
+
+                    <!-- Task 5 -->
+                    <div class="w-full flex items-center gap-3 p-4 text-left hover:bg-gray-50 rounded-b-xl">
+
+                        <input type="checkbox" class="w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
+
+                        <div class="flex-1 min-w-0">
+                            <p class="text-black text-sm font-semibold">
+                                Review project tasks
+                            </p>
+
+                            <p class="text-gray-400 text-xs mt-1">
+                                Marketing launch
+                            </p>
+                        </div>
+
+                        <span class="w-2.5 h-2.5 bg-orange-500 rounded-full shrink-0"></span>
+                        <span class="text-black text-sm font-medium">Low</span>
+                        <span class="text-gray-400 text-sm">Today</span>
+
+                        <img src="./Images/chevron-left.svg" alt="" class="w-4 h-4">
+
+                    </div>
+
+                </div>
+
+                <!-- Activity Separate Box -->
+               <div class="w-[46%] bg-white border border-gray-200 rounded-xl p-4">
+
+                    <!-- Activity Heading -->
+                    <h2 class="text-lg font-bold text-black">
+                        Activity
+                    </h2>
+
+                    <!-- Grey Divider -->
+                    <div class="border-b border-gray-200 mt-4 mb-5"></div>
+
+                    <!-- Activity 1 -->
+                    <div class="flex items-start gap-3 mb-6">
+
+                        <div class="w-9 h-9 bg-black rounded-full flex items-center justify-center shrink-0">
+                            <span class="text-white text-xs font-semibold">HA</span>
+                        </div>
+
+                        <div class="min-w-0">
+                            <p class="text-sm text-black">
+                                <span class="font-semibold">Hassan</span>
+                                <span class="text-gray-500"> moved "Design empty states" to </span>
+                                <span class="font-semibold">Review</span>
+                            </p>
+
+                            <p class="text-gray-400 text-xs mt-2">
+                                10 min ago
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Activity 2 -->
+                    <div class="flex items-start gap-3 mb-6">
+
+                        <div class="w-9 h-9 bg-blue-600 rounded-full flex items-center justify-center shrink-0">
+                            <span class="text-white text-xs font-semibold">UL</span>
+                        </div>
+
+                        <div class="min-w-0">
+                            <p class="text-sm text-black">
+                                <span class="font-semibold">Usama</span>
+                                <span class="text-gray-500"> commented on "Build kanban drag and drop"</span>
+                            </p>
+
+                            <p class="text-gray-400 text-xs mt-2">
+                                1 hour ago
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Activity 3 -->
+                    <div class="flex items-start gap-3 mb-6">
+
+                        <div class="w-9 h-9 bg-blue-100 rounded-full flex items-center justify-center shrink-0">
+                            <span class="text-blue-700 text-xs font-semibold">AK</span>
+                        </div>
+
+                        <div class="min-w-0">
+                            <p class="text-sm text-black">
+                                <span class="font-semibold">You</span>
+                                <span class="text-gray-500"> "Create color tokens"</span>
+                            </p>
+
+                            <p class="text-gray-400 text-xs mt-2">
+                                3 hours ago
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Activity 4 -->
+                    <div class="flex items-start gap-3">
+
+                        <div class="w-9 h-9 bg-black rounded-full flex items-center justify-center shrink-0">
+                            <span class="text-white text-xs font-semibold">HA</span>
+                        </div>
+
+                        <div class="min-w-0">
+                            <p class="text-sm text-black">
+                                <span class="font-semibold">Hassan</span>
+                                <span class="text-gray-500"> Added 3 tasks to mobile app</span>
+                            </p>
+
+                            <p class="text-gray-400 text-xs mt-2">
+                                Yesterday
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+           
+            <!-- Project Progress and Tasks Done Section -->
+<div class="flex items-start justify-between gap-6 mt-6">
+
+    <!-- Left: Project Progress Box -->
+    <div class="w-[48%] bg-white border border-gray-200 rounded-xl p-6">
+
+        <h2 class="text-lg font-bold text-black mb-5">
+            Project Progress
         </h2>
 
-        <a href="#" class="text-blue-600 text-sm font-medium">
-            View board
-        </a>
+        <!-- Website Redesign -->
+        <div class="mb-5">
+            <div class="flex items-center justify-between mb-2">
+                <p class="text-sm font-medium text-black">
+                    Website redesign
+                </p>
+                <span class="text-sm text-gray-500">54%</span>
+            </div>
+
+            <div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
+                <div class="w-[54%] h-full bg-blue-600 rounded-full"></div>
+            </div>
+        </div>
+
+        <!-- Mobile App -->
+        <div class="mb-5">
+            <div class="flex items-center justify-between mb-2">
+                <p class="text-sm font-medium text-black">
+                    Mobile app
+                </p>
+                <span class="text-sm text-gray-500">34%</span>
+            </div>
+
+            <div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
+                <div class="w-[34%] h-full bg-green-500 rounded-full"></div>
+            </div>
+        </div>
+
+        <!-- Marketing Launch -->
+        <div>
+            <div class="flex items-center justify-between mb-2">
+                <p class="text-sm font-medium text-black">
+                    Marketing launch
+                </p>
+                <span class="text-sm text-gray-500">82%</span>
+            </div>
+
+            <div class="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
+                <div class="w-[82%] h-full bg-orange-500 rounded-full"></div>
+            </div>
+        </div>
 
     </div>
 
-    <!-- Grey Line -->
-    <div class="border-b border-gray-200"></div>
+    <!-- Right: Tasks Done This Week Box -->
+    <div class="w-[50%] bg-white border border-gray-200 rounded-xl p-6 -mt-15">
 
+        <div class="flex items-center justify-between mb-6">
+            <h2 class="text-lg font-bold text-black">
+                Tasks done this week
+            </h2>
 
-    <!-- Task 1 -->
-    <button type="button"
-        class="w-full flex items-center gap-3 p-4 border-b border-gray-200 text-left hover:bg-gray-50">
-
-        <input type="checkbox"
-    class="w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
-
-        <div class="flex-1 min-w-0">
-            <p class="text-black text-sm font-semibold">
-                Build Kanban drag and drop
-            </p>
-            <p class="text-gray-400 text-xs mt-1">
-                Website redesign
-            </p>
+            <span class="text-sm text-gray-500">
+                18 Total
+            </span>
         </div>
+<!-- Graph -->
+<div class="flex items-end justify-around h-48 border-b border-gray-300 px-3">
 
-        <input type="checkbox"
-    class="w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
+    <!-- Monday -->
+    <div class="flex flex-col items-center justify-end h-full gap-2">
+        <span class="text-xs text-gray-500">2</span>
+        <div class="w-7 h-[35%] bg-blue-700 rounded-t-md"></div>
+        <span class="text-xs text-gray-500">Mon</span>
+    </div>
 
-        <span class="text-black text-sm font-medium">High</span>
+    <!-- Tuesday -->
+    <div class="flex flex-col items-center justify-end h-full gap-2">
+        <span class="text-xs text-gray-500">4</span>
+        <div class="w-7 h-[60%] bg-blue-700 rounded-t-md"></div>
+        <span class="text-xs text-gray-500">Tue</span>
+    </div>
 
-        <span class="text-gray-400 text-sm">Today</span>
+    <!-- Wednesday -->
+    <div class="flex flex-col items-center justify-end h-full gap-2">
+        <span class="text-xs text-gray-500">3</span>
+        <div class="w-7 h-[45%] bg-blue-700 rounded-t-md"></div>
+        <span class="text-xs text-gray-500">Wed</span>
+    </div>
 
-        <img src="./Images/chevron-left.svg" alt="" class="w-4 h-4">
+    <!-- Thursday -->
+    <div class="flex flex-col items-center justify-end h-full gap-2">
+        <span class="text-xs text-gray-500">5</span>
+        <div class="w-7 h-[75%] bg-blue-700 rounded-t-md"></div>
+        <span class="text-xs text-gray-500">Thu</span>
+    </div>
 
-    </button>
+    <!-- Friday -->
+    <div class="flex flex-col items-center justify-end h-full gap-2">
+        <span class="text-xs text-gray-500">4</span>
+        <div class="w-7 h-[60%] bg-blue-700 rounded-t-md"></div>
+        <span class="text-xs text-gray-500">Fri</span>
+    </div>
 
+    <!-- Saturday -->
+    <div class="flex flex-col items-center justify-end h-full gap-2">
+        <span class="text-xs text-gray-500">0</span>
+        <span class="text-xs text-gray-500">Sat</span>
+    </div>
 
-    <!-- Task 2 -->
-    <button type="button"
-        class="w-full flex items-center gap-3 p-4 border-b border-gray-200 text-left hover:bg-gray-50">
-
-        <span class="w-4 h-4 border border-gray-300 rounded shrink-0"></span>
-
-        <div class="flex-1 min-w-0">
-            <p class="text-black text-sm font-semibold">
-                Create login page
-            </p>
-            <p class="text-gray-400 text-xs mt-1">
-                Website redesign
-            </p>
-        </div>
-
-        <span class="w-2.5 h-2.5 bg-red-500 rounded-full shrink-0"></span>
-
-        <span class="text-black text-sm font-medium">High</span>
-
-        <span class="text-gray-400 text-sm">Today</span>
-
-        <img src="./Images/chevron-left.svg" alt="" class="w-4 h-4">
-
-    </button>
-
-
-    <!-- Task 3 -->
-    <button type="button"
-        class="w-full flex items-center gap-3 p-4 border-b border-gray-200 text-left hover:bg-gray-50">
-
-        <span class="w-4 h-4 border border-gray-300 rounded shrink-0"></span>
-
-        <div class="flex-1 min-w-0">
-            <p class="text-black text-sm font-semibold">
-                Update mobile layout
-            </p>
-            <p class="text-gray-400 text-xs mt-1">
-                Mobile app
-            </p>
-        </div>
-
-        <span class="w-2.5 h-2.5 bg-orange-500 rounded-full shrink-0"></span>
-
-        <span class="text-black text-sm font-medium">Medium</span>
-
-        <span class="text-gray-400 text-sm">Today</span>
-
-        <img src="./Images/chevron-left.svg" alt="" class="w-4 h-4">
-
-    </button>
-
-
-    <!-- Task 4 -->
-    <button type="button"
-        class="w-full flex items-center gap-3 p-4 border-b border-gray-200 text-left hover:bg-gray-50">
-
-        <span class="w-4 h-4 border border-gray-300 rounded shrink-0"></span>
-
-        <div class="flex-1 min-w-0">
-            <p class="text-black text-sm font-semibold">
-                Design dashboard
-            </p>
-            <p class="text-gray-400 text-xs mt-1">
-                Website redesign
-            </p>
-        </div>
-
-        <span class="w-2.5 h-2.5 bg-blue-600 rounded-full shrink-0"></span>
-
-        <span class="text-black text-sm font-medium">Medium</span>
-
-        <span class="text-gray-400 text-sm">Today</span>
-
-        <img src="./Images/chevron-left.svg" alt="" class="w-4 h-4">
-
-    </button>
-
-
-    <!-- Task 5 -->
-    <button type="button"
-        class="w-full flex items-center gap-3 p-4 text-left hover:bg-gray-50 rounded-b-xl">
-
-        <span class="w-4 h-4 border border-gray-300 rounded shrink-0"></span>
-
-        <div class="flex-1 min-w-0">
-            <p class="text-black text-sm font-semibold">
-                Review project tasks
-            </p>
-            <p class="text-gray-400 text-xs mt-1">
-                Marketing launch
-            </p>
-        </div>
-
-        <span class="w-2.5 h-2.5 bg-orange-500 rounded-full shrink-0"></span>
-
-        <span class="text-black text-sm font-medium">Low</span>
-
-        <span class="text-gray-400 text-sm">Today</span>
-
-        <img src="./Images/chevron-left.svg" alt="" class="w-4 h-4">
-
-    </button>
+    <!-- Sunday -->
+    <div class="flex flex-col items-center justify-end h-full gap-2">
+        <span class="text-xs text-gray-500">0</span>
+        <span class="text-xs text-gray-500">Sun</span>
+    </div>
 
 </div>
+    </div>
 
-    </section>
+</div>
+        </section>
 
-</main>
+    </main>
 
 </div>
 
@@ -518,7 +698,13 @@
         }
 
     });
+        document.querySelector('a[href="./dashboard.html"]').addEventListener("click", function() {
+        document.getElementById("pageTitle").classList.remove("text-black");
+        document.getElementById("pageTitle").classList.add("text-blue-600");
+    });
+
+
 </script>
-       
+
 </body>
 </html>

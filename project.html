@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowDesk Board</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100">
+
+<div class="flex gap-5 px-4 pt-4">
+
+    <!-- Sidebar -->
+    <aside class="w-64 h-[95vh] ml-4 bg-gray-50 border-r border-gray-300 flex flex-col p-4 shrink-0">
+
+        <!-- Logo Section -->
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex items-center gap-2">
+                <img src="./Images/favicon-512.png" alt="" class="w-8 h-8">
+                <span class="text-xl font-bold text-black">FlowDesk</span>
+            </div>
+
+            <button type="button" class="cursor-pointer">
+                <img src="./Images/sidebar-toggle.svg" alt="Toggle Sidebar" class="w-5 h-5">
+            </button>
+        </div>
+
+        <!-- Workspace Button -->
+        <button type="button" class="w-full bg-white border border-gray-200 rounded-lg p-3 flex items-center justify-between mb-6 cursor-pointer">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-black rounded-md flex items-center justify-center">
+                    <span class="text-white font-bold">O</span>
+                </div>
+
+                <div class="text-left">
+                    <p class="text-black font-semibold">Ocyber Team</p>
+                    <p class="text-gray-400 text-xs">Workspace</p>
+                </div>
+            </div>
+
+            <img src="./Images/chevrons-up-down.svg" alt="" class="w-5 h-5">
+        </button>
+
+       
+<!-- Navigation -->
+<nav class="flex flex-col gap-2">
+
+    <a href="./dashboard.html"
+       class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:bg-blue-50 hover:text-blue-600">
+        <img src="./Images/dashboard.svg" alt="" class="w-5 h-5">
+        <span>Dashboard</span>
+    </a>
+
+    <a href="./board.html"
+       class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:bg-blue-50 hover:text-blue-600">
+        <img src="./Images/board.svg" alt="" class="w-5 h-5">
+        <span>Board</span>
+        <span class="ml-auto text-xs">24</span>
+    </a>
+
+    <a href="./projects.html"
+       class="flex items-center gap-3 p-2 rounded-lg border border-gray-300 bg-blue-50 text-blue-600">
+        <img src="./Images/folder.svg" alt="" class="w-5 h-5">
+        <span>Projects</span>
+        <span class="ml-auto text-xs">24</span>
+    </a>
+
+    <a href="./inbox.html"
+       class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:bg-blue-50 hover:text-blue-600">
+        <img src="./Images/inbox.svg" alt="" class="w-5 h-5">
+        <span>Inbox</span>
+        <span class="ml-auto text-xs">3</span>
+    </a>
+
+    <a href="./settings.html"
+       class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:bg-blue-50 hover:text-blue-600">
+        <img src="./Images/settings.svg" alt="" class="w-5 h-5">
+        <span>Settings</span>
+    </a>
+
+</nav>
+
+
+        <!-- Projects -->
+        <div class="mt-8 flex flex-col gap-4">
+
+            <div class="flex items-center gap-3">
+                <div class="w-2.5 h-2.5 bg-blue-600 rounded-sm"></div>
+                <span class="text-black text-sm">Website redesign</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <div class="w-2.5 h-2.5 bg-green-500 rounded-sm"></div>
+                <span class="text-black text-sm">Mobile app</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <div class="w-2.5 h-2.5 bg-orange-500 rounded-sm"></div>
+                <span class="text-black text-sm">Marketing launch</span>
+            </div>
+
+        </div>
+
+        <!-- Profile Section -->
+        <div class="mt-auto border-t border-gray-300 pt-4">
+            <div class="flex items-center gap-3">
+
+                <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+                    <span class="text-blue-600 font-semibold">AK</span>
+                </div>
+
+                <div class="flex-1">
+                    <p class="text-black text-sm font-semibold">Ayesha Khan</p>
+                    <p class="text-gray-400 text-xs">ayesha@ocyber.io</p>
+                </div>
+
+                <button type="button" class="cursor-pointer">
+                    <img src="./Images/more-horizontal.svg" alt="More options" class="w-5 h-5">
+                </button>
+
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main Section -->
+    <main class="flex-1 min-w-0">
+
+        <!-- Top Navbar -->
+        <header class="w-full">
+
+            <div class="flex items-center gap-6 py-3">
+
+                <div class="flex items-center gap-2 shrink-0">
+                    <span class="text-gray-500 font-medium cursor-default">Ocyber Team</span>
+                    <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4">
+                    <span id="pageTitle" class="text-black font-semibold cursor-default">Projects</span>
+                </div>
+
+                <div class="flex items-center gap-2 ml-auto">
+
+                    <div class="flex items-center gap-2 border border-gray-400 rounded-lg bg-white px-3 py-2 w-72">
+                        <img src="./Images/search.svg" alt="" class="w-5 h-5 shrink-0">
+
+                        <input type="text" id="searchInput"
+                            placeholder="Search tasks and project"
+                            class="w-full min-w-0 outline-none text-sm text-gray-700 placeholder:text-gray-400 bg-transparent">
+
+                        <button type="button"
+                            onclick="document.getElementById('searchInput').focus()"
+                            class="border border-gray-300 rounded px-2 py-1 text-xs text-gray-500 whitespace-nowrap cursor-pointer">
+                            Ctrl K
+                        </button>
+                    </div>
+
+                    <button type="button" class="relative border border-gray-300 bg-white rounded-lg p-2 cursor-pointer">
+                        <img src="./Images/bell.svg" alt="Notifications" class="w-5 h-5">
+                        <span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
+                    </button>
+
+                    <button type="button"
+                        onclick="document.body.classList.toggle('dark')"
+                        class="border border-gray-300 bg-white rounded-lg p-2 cursor-pointer">
+                        <img src="./Images/moon.svg" alt="Dark mode" class="w-5 h-5">
+                    </button>
+
+                    <button type="button" class="w-9 h-9 bg-gray-200 rounded-full flex items-center justify-center shrink-0 cursor-pointer">
+                        <span class="text-blue-600 font-semibold text-sm">AK</span>
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="w-full border-b-2 border-gray-300"></div>
+
+        </header>
+
+        <!-- Board Content -->
+        <section class="pt-8">
+
+            <div class="flex items-center justify-between mb-8">
+
+                <div>
+                    <h1 class="text-2xl font-bold text-black">Projects</h1>
+                    <p class="text-gray-500 text-sm mt-2">9 active projects in Ocyber Team</p>
+                </div>
+
+                <button type="button"
+                    class="bg-blue-600 text-white font-medium px-5 py-2.5 rounded-lg hover:bg-blue-700 cursor-pointer">
+                    + New project
+                </button>
+
+            </div>
+
+            <!-- Board Filters -->
+            <div class="flex items-center justify-between mt-6">
+
+                <div class="flex items-center gap-4">
+
+                    <div class="flex items-center gap-2 border border-gray-300 bg-white rounded-lg px-3 py-2 w-52">
+                        <img src="./Images/search.svg" alt="" class="w-5 h-5">
+                        <input type="text" placeholder="Search projects"
+                            class="w-full outline-none text-sm text-gray-700 placeholder:text-gray-400">
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <span class="text-sm text-gray-500">Sort by</span>
+                        <button type="button" class="flex items-center justify-between gap-3 border border-gray-300 bg-white rounded-lg px-3 py-2 text-sm text-black">
+                            All
+                            <img src="./Images/chevron-down.svg" alt="" class="w-4 h-4">
+                        </button>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <span class="text-sm text-gray-500">Status</span>
+                        <button type="button" class="flex items-center justify-between gap-3 border border-gray-300 bg-white rounded-lg px-3 py-2 text-sm text-black">
+                            All
+                            <img src="./Images/chevron-down.svg" alt="" class="w-4 h-4">
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Board and List Toggle -->
+            <div class="flex justify-end -mt-10">
+                <div class="flex items-center gap-1 bg-gray-200 rounded-lg p-1">
+                    <button type="button" class="bg-white rounded-md px-4 py-2 text-sm font-medium text-black">
+                        Grid
+                    </button>
+                    <button type="button" class="px-4 py-2 text-sm text-gray-500">
+                        List
+                    </button>
+                </div>
+            </div>

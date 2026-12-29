@@ -1,0 +1,529 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowDesk Board</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100">
+
+<div class="flex gap-5 px-4 pt-4">
+
+    <!-- Sidebar -->
+    <aside class="w-64 h-[95vh] ml-4 bg-gray-50 border-r border-gray-300 flex flex-col p-4 shrink-0">
+
+        <!-- Logo Section -->
+        <div class="flex items-center justify-between mb-8">
+            <div class="flex items-center gap-2">
+                <img src="./Images/favicon-512.png" alt="" class="w-8 h-8">
+                <span class="text-xl font-bold text-black">FlowDesk</span>
+            </div>
+
+            <button type="button" class="cursor-pointer">
+                <img src="./Images/sidebar-toggle.svg" alt="Toggle Sidebar" class="w-5 h-5">
+            </button>
+        </div>
+
+        <!-- Workspace Button -->
+        <button type="button" class="w-full bg-white border border-gray-200 rounded-lg p-3 flex items-center justify-between mb-6 cursor-pointer">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-black rounded-md flex items-center justify-center">
+                    <span class="text-white font-bold">O</span>
+                </div>
+
+                <div class="text-left">
+                    <p class="text-black font-semibold">Ocyber Team</p>
+                    <p class="text-gray-400 text-xs">Workspace</p>
+                </div>
+            </div>
+
+            <img src="./Images/chevrons-up-down.svg" alt="" class="w-5 h-5">
+        </button>
+
+        <!-- Navigation -->
+        <nav class="flex flex-col gap-2">
+
+            <a href="./dashboard.html"
+               class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:border hover:border-gray-300 hover:text-blue-600 cursor-pointer">
+                <img src="./Images/dashboard.svg" alt="" class="w-5 h-5">
+                <span>Dashboard</span>
+            </a>
+
+            <a href="./board.html"
+               class="flex items-center gap-3 p-2 rounded-lg border border-gray-300 bg-blue-50 text-blue-600 cursor-pointer">
+                <img src="./Images/board.svg" alt="" class="w-5 h-5">
+                <span>Board</span>
+                <span class="ml-auto text-xs">24</span>
+            </a>
+
+            <button type="button" class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:border hover:border-gray-300 hover:text-blue-600 cursor-pointer">
+                <img src="./Images/folder.svg" alt="" class="w-5 h-5">
+                <span>Project</span>
+                <span class="ml-auto text-xs">9</span>
+            </button>
+
+            <button type="button" class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:border hover:border-gray-300 hover:text-blue-600 cursor-pointer">
+                <img src="./Images/inbox.svg" alt="" class="w-5 h-5">
+                <span>Inbox</span>
+                <span class="ml-auto text-xs">3</span>
+            </button>
+
+            <button type="button" class="flex items-center gap-3 p-2 rounded-lg border border-transparent text-gray-500 hover:border-gray-300 hover:text-blue-600 cursor-pointer">
+                <img src="./Images/settings.svg" alt="" class="w-5 h-5">
+                <span>Settings</span>
+            </button>
+
+        </nav>
+
+        <!-- Projects -->
+        <div class="mt-8 flex flex-col gap-4">
+
+            <div class="flex items-center gap-3">
+                <div class="w-2.5 h-2.5 bg-blue-600 rounded-sm"></div>
+                <span class="text-black text-sm">Website redesign</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <div class="w-2.5 h-2.5 bg-green-500 rounded-sm"></div>
+                <span class="text-black text-sm">Mobile app</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <div class="w-2.5 h-2.5 bg-orange-500 rounded-sm"></div>
+                <span class="text-black text-sm">Marketing launch</span>
+            </div>
+
+        </div>
+
+        <!-- Profile Section -->
+        <div class="mt-auto border-t border-gray-300 pt-4">
+            <div class="flex items-center gap-3">
+
+                <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+                    <span class="text-blue-600 font-semibold">AK</span>
+                </div>
+
+                <div class="flex-1">
+                    <p class="text-black text-sm font-semibold">Ayesha Khan</p>
+                    <p class="text-gray-400 text-xs">ayesha@ocyber.io</p>
+                </div>
+
+                <button type="button" class="cursor-pointer">
+                    <img src="./Images/more-horizontal.svg" alt="More options" class="w-5 h-5">
+                </button>
+
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main Section -->
+    <main class="flex-1 min-w-0">
+
+        <!-- Top Navbar -->
+        <header class="w-full">
+
+            <div class="flex items-center gap-6 py-3">
+
+                <div class="flex items-center gap-2 shrink-0">
+                    <span class="text-gray-500 font-medium cursor-default">Ocyber Team</span>
+                    <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4">
+                    <span id="pageTitle" class="text-black font-semibold cursor-default">Board</span>
+                </div>
+
+                <div class="flex items-center gap-2 ml-auto">
+
+                    <div class="flex items-center gap-2 border border-gray-400 rounded-lg bg-white px-3 py-2 w-72">
+                        <img src="./Images/search.svg" alt="" class="w-5 h-5 shrink-0">
+
+                        <input type="text" id="searchInput"
+                            placeholder="Search tasks and project"
+                            class="w-full min-w-0 outline-none text-sm text-gray-700 placeholder:text-gray-400 bg-transparent">
+
+                        <button type="button"
+                            onclick="document.getElementById('searchInput').focus()"
+                            class="border border-gray-300 rounded px-2 py-1 text-xs text-gray-500 whitespace-nowrap cursor-pointer">
+                            Ctrl K
+                        </button>
+                    </div>
+
+                    <button type="button" class="relative border border-gray-300 bg-white rounded-lg p-2 cursor-pointer">
+                        <img src="./Images/bell.svg" alt="Notifications" class="w-5 h-5">
+                        <span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
+                    </button>
+
+                    <button type="button"
+                        onclick="document.body.classList.toggle('dark')"
+                        class="border border-gray-300 bg-white rounded-lg p-2 cursor-pointer">
+                        <img src="./Images/moon.svg" alt="Dark mode" class="w-5 h-5">
+                    </button>
+
+                    <button type="button" class="w-9 h-9 bg-gray-200 rounded-full flex items-center justify-center shrink-0 cursor-pointer">
+                        <span class="text-blue-600 font-semibold text-sm">AK</span>
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="w-full border-b-2 border-gray-300"></div>
+
+        </header>
+
+        <!-- Task Details and Right Side Box -->
+        <div class="flex items-start gap-8 pt-8">
+
+            <!-- Task Details Section -->
+            <section class="pl-2 flex-1 min-w-0">
+
+                <!-- Back to Board -->
+                <a href="./board.html" class="flex items-center gap-2 text-blue-600 text-sm font-medium mb-6">
+                    <img src="./Images/chevron-left.svg" alt="" class="w-5 h-5">
+                    Back to board
+                </a>
+
+                <!-- Task Heading -->
+                <p class="text-sm text-gray-400 mb-2">
+                    FD-12 - Website redesign
+                </p>
+
+                <h1 class="text-2xl font-bold text-black mb-6">
+                    Build Kanban drag and drop
+                </h1>
+
+                <!-- Description -->
+                <div class="mb-6">
+                    <h2 class="text-base font-semibold text-black mb-2">
+                        Description
+                    </h2>
+
+                    <p class="text-sm text-gray-500 leading-6">
+                        Build a drag and drop Kanban board that allows team members
+                        to easily move task cards between different columns and
+                        manage their project workflow.
+                    </p>
+                </div>
+
+                <!-- Checklist -->
+                <div class="mb-7">
+
+                    <div class="flex items-center gap-3 mb-3">
+                        <h2 class="text-base font-bold text-black">
+                            Checklist
+                        </h2>
+
+                        <span id="checkCount" class="text-xs text-gray-400">
+                            2 of 5 done
+                        </span>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="w-full h-2 bg-gray-200 rounded-full mb-4">
+                        <div id="progressBar" class="w-2/5 h-2 bg-blue-600 rounded-full"></div>
+                    </div>
+
+                    <!-- Checklist Item 1 -->
+                    <label class="flex items-center gap-3 border-t border-gray-200 py-3 cursor-pointer">
+                        <input type="checkbox" checked class="w-4 h-4 accent-blue-600">
+                        <span class="text-sm text-gray-500 line-through">
+                            Make task cards draggable
+                        </span>
+                    </label>
+
+                    <!-- Checklist Item 2 -->
+                    <label class="flex items-center gap-3 border-t border-gray-200 py-3 cursor-pointer">
+                        <input type="checkbox" checked class="w-4 h-4 accent-blue-600">
+                        <span class="text-sm text-gray-500 line-through">
+                            Add dragover and drop handlers to columns
+                        </span>
+                    </label>
+
+                    <!-- Checklist Item 3 -->
+                    <label class="flex items-center gap-3 border-t border-gray-200 py-3 cursor-pointer">
+                        <input type="checkbox" class="w-4 h-4 accent-blue-600">
+                        <span class="text-sm text-black">
+                            Update task status after drop
+                        </span>
+                    </label>
+
+                    <!-- Checklist Item 4 -->
+                    <label class="flex items-center gap-3 border-t border-gray-200 py-3 cursor-pointer">
+                        <input type="checkbox" class="w-4 h-4 accent-blue-600">
+                        <span class="text-sm text-black">
+                            Add smooth drag animation
+                        </span>
+                    </label>
+
+                    <!-- Checklist Item 5 -->
+                    <label class="flex items-center gap-3 border-t border-gray-200 py-3 cursor-pointer">
+                        <input type="checkbox" class="w-4 h-4 accent-blue-600">
+                        <span class="text-sm text-black">
+                            Test drag and drop functionality
+                        </span>
+                    </label>
+
+                </div>
+
+                <!-- Comments -->
+                <div class="mb-6">
+
+                    <h2 class="text-base font-bold text-black mb-5">
+                        Comments
+                    </h2>
+
+                    <!-- Comment 1 -->
+                    <div class="flex items-start gap-3 mb-5">
+
+                        <div class="w-9 h-9 bg-blue-600 rounded-full flex items-center justify-center shrink-0">
+                            <span class="text-white text-xs font-semibold">UL</span>
+                        </div>
+
+                        <div class="flex-1">
+                            <div class="flex items-center gap-3 mb-1">
+                                <span class="text-sm font-semibold text-black">
+                                    Usama Liaqat
+                                </span>
+
+                                <span class="text-xs text-gray-400">
+                                    1 hour ago
+                                </span>
+                            </div>
+
+                            <p class="text-sm text-gray-500 leading-6">
+                                The drag and drop functionality is coming together.
+                                We should also make sure the cards move smoothly
+                                between columns.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Comment 2 -->
+                    <div class="flex items-start gap-3 mb-6">
+
+                        <div class="w-9 h-9 bg-black rounded-full flex items-center justify-center shrink-0">
+                            <span class="text-white text-xs font-semibold">HA</span>
+                        </div>
+
+                        <div class="flex-1">
+                            <div class="flex items-center gap-3 mb-1">
+                                <span class="text-sm font-semibold text-black">
+                                    Hassan Adeel
+                                </span>
+
+                                <span class="text-xs text-gray-400">
+                                    1 hour ago
+                                </span>
+                            </div>
+
+                            <p class="text-sm text-gray-500 leading-6">
+                                I have completed the initial setup. We can now
+                                work on testing the drag and drop handlers.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Add Comment -->
+                    <div class="flex items-start gap-3">
+
+                        <div class="w-9 h-9 bg-blue-100 rounded-full flex items-center justify-center shrink-0">
+                            <span class="text-blue-700 text-xs font-semibold">AK</span>
+                        </div>
+
+                        <div class="flex-1">
+
+                            <textarea id="commentInput"
+                                rows="3"
+                                placeholder="Comments"
+                                class="w-full border border-gray-300 rounded-lg bg-white p-3 text-sm text-black outline-none focus:border-blue-500 resize-none"></textarea>
+
+                            <button type="button"
+                                onclick="addComment()"
+                                class="mt-3 bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium px-5 py-2.5 rounded-lg cursor-pointer">
+                                Add comment
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div id="newComments" class="mt-5"></div>
+
+                </div>
+
+            </section>
+
+            <!-- Right Side Details Box -->
+            <aside class="w-72 shrink-0 bg-gray-100 border border-gray-300 rounded-lg p-5">
+
+                <!-- Status -->
+                <p class="text-sm text-gray-500 mb-2">Status</p>
+
+                <button type="button" class="w-full flex items-center justify-between bg-white border border-gray-300 rounded-md px-3 py-2">
+                    <span class="text-sm font-medium text-black">In progress</span>
+                    <img src="./Images/chevron-down.svg" alt="" class="w-4 h-4">
+                </button>
+
+                <div class="border-b border-gray-300 my-5"></div>
+
+                <!-- Assignees -->
+                <div class="flex items-center justify-between mb-4">
+                    <p class="text-sm text-gray-500">Assignees</p>
+                    <img src="./Images/plus.svg" alt="Add assignee" class="w-4 h-4">
+                </div>
+
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-blue-700 text-xs font-semibold">
+                        AK
+                    </div>
+                    <span class="text-sm text-black">Ayesha Khan</span>
+                </div>
+
+                <div class="flex items-center gap-3 mb-5">
+                    <div class="w-8 h-8 rounded-full bg-black flex items-center justify-center text-white text-xs font-semibold">
+                        HA
+                    </div>
+                    <span class="text-sm text-black">Hassan Adeel</span>
+                </div>
+
+                <div class="border-b border-gray-300 my-5"></div>
+
+                <!-- Priority -->
+                <p class="text-sm text-gray-500 mb-2">Priority</p>
+
+                <button type="button" class="bg-red-600 text-white text-xs font-medium rounded px-4 py-1.5 mb-5">
+                    High
+                </button>
+                         
+                <!-- Created, Due Date and Estimate -->
+                <div class="grid grid-cols-2 gap-y-5">
+
+                    <div>
+                        <p class="text-sm text-gray-500 mb-1">Created</p>
+                        <p class="text-sm text-black">Dec 14, 2026</p>
+                    </div>
+
+                    <div>
+                        <p class="text-sm text-gray-500 mb-1">Due date</p>
+                        <p class="text-sm text-black">Dec 24, 2026</p>
+                    </div>
+
+                    <div>
+                        <p class="text-sm text-gray-500 mb-1">Estimate</p>
+                        <p class="text-sm text-black">2 days</p>
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+        <script>
+
+            // Checklist Progress
+            const checklist = document.querySelectorAll(
+                'input[type="checkbox"]'
+            );
+
+            function updateProgress() {
+
+                const total = checklist.length;
+
+                const completed = document.querySelectorAll(
+                    'input[type="checkbox"]:checked'
+                ).length;
+
+                document.getElementById("checkCount").textContent =
+                    completed + " of " + total + " done";
+
+                document.getElementById("progressBar").style.width =
+                    (completed / total * 100) + "%";
+
+                checklist.forEach(function(item) {
+
+                    item.nextElementSibling.classList.toggle(
+                        "line-through",
+                        item.checked
+                    );
+
+                    item.nextElementSibling.classList.toggle(
+                        "text-gray-500",
+                        item.checked
+                    );
+
+                    item.nextElementSibling.classList.toggle(
+                        "text-black",
+                        !item.checked
+                    );
+
+                });
+
+            }
+
+            checklist.forEach(function(item) {
+                item.addEventListener("change", updateProgress);
+            });
+
+            // Add Comment
+            function addComment() {
+
+                const input = document.getElementById("commentInput");
+
+                const comment = input.value.trim();
+
+                if (comment === "") {
+                    return;
+                }
+
+                const commentBox = document.createElement("div");
+                commentBox.className = "flex items-start gap-3 mb-5";
+
+                const avatar = document.createElement("div");
+                avatar.className =
+                    "w-9 h-9 bg-blue-100 rounded-full flex items-center justify-center shrink-0";
+
+                avatar.innerHTML =
+                    '<span class="text-blue-700 text-xs font-semibold">AK</span>';
+
+                const content = document.createElement("div");
+                content.className = "flex-1";
+
+                const heading = document.createElement("div");
+                heading.className = "flex items-center gap-3 mb-1";
+
+                heading.innerHTML =
+                    '<span class="text-sm font-semibold text-black">Ayesha Khan</span>' +
+                    '<span class="text-xs text-gray-400">Just now</span>';
+
+                const paragraph = document.createElement("p");
+                paragraph.className =
+                    "text-sm text-gray-500 leading-6";
+
+                paragraph.textContent = comment;
+
+                content.appendChild(heading);
+                content.appendChild(paragraph);
+
+                commentBox.appendChild(avatar);
+                commentBox.appendChild(content);
+
+                document.getElementById("newComments").appendChild(commentBox);
+
+                input.value = "";
+              
+            }
+
+        </script>
+        
+      
+                 
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowDesk Settings</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100">
+
+<div class="flex gap-5 px-4 pt-4">
+
+    <!-- Sidebar -->
+    <aside class="w-64 h-[95vh] ml-4 bg-gray-50 border-r border-gray-300 flex flex-col p-4 shrink-0">
+
+        <!-- Logo Section -->
+        <div class="flex items-center justify-between mb-8">
+
+            <div class="flex items-center gap-2">
+                <img src="./Images/favicon-512.png" alt="" class="w-8 h-8">
+                <span class="text-xl font-bold text-black">FlowDesk</span>
+            </div>
+
+            <button type="button" class="cursor-pointer">
+                <img src="./Images/sidebar-toggle.svg" alt="Toggle Sidebar" class="w-5 h-5">
+            </button>
+
+        </div>
+
+
+        <!-- Workspace Button -->
+        <button type="button" class="w-full bg-white border border-gray-200 rounded-lg p-3 flex items-center justify-between mb-6 cursor-pointer">
+
+            <div class="flex items-center gap-2">
+
+                <div class="w-8 h-8 bg-black rounded-md flex items-center justify-center">
+                    <span class="text-white font-bold">O</span>
+                </div>
+
+                <div class="text-left">
+                    <p class="text-black font-semibold">Ocyber Team</p>
+                    <p class="text-gray-400 text-xs">Workspace</p>
+                </div>
+
+            </div>
+
+            <img src="./Images/chevrons-up-down.svg" alt="" class="w-5 h-5">
+
+        </button>
+
+
+        <!-- Navigation -->
+        <nav class="flex flex-col gap-2">
+
+            <a href="./dashboard.html"
+                class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:border hover:border-gray-300 hover:text-blue-600">
+
+                <img src="./Images/dashboard.svg" alt="" class="w-5 h-5">
+                <span>Dashboard</span>
+
+            </a>
+
+
+            <a href="./board.html"
+                class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:border hover:border-gray-300 hover:text-blue-600">
+
+                <img src="./Images/board.svg" alt="" class="w-5 h-5">
+                <span>Board</span>
+                <span class="ml-auto text-xs">24</span>
+
+            </a>
+
+
+          <a href="./project.html" class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:border hover:border-gray-300 hover:text-blue-600 cursor-pointer">
+    <img src="./Images/folder.svg" alt="" class="w-5 h-5">
+    <span>Project</span>
+    <span class="ml-auto text-xs">9</span>
+</a>
+
+
+            <button type="button" class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:border hover:border-gray-300 hover:text-blue-600">
+
+                <img src="./Images/inbox.svg" alt="" class="w-5 h-5">
+                <span>Inbox</span>
+                <span class="ml-auto text-xs">3</span>
+
+            </button>
+
+
+            <!-- Active Settings -->
+            <a href="./settings.html"
+                class="flex items-center gap-3 p-2 rounded-lg border border-gray-300 bg-gray-200 text-blue-600 cursor-pointer">
+
+                <img src="./Images/settings.svg" alt="" class="w-5 h-5">
+                <span>Settings</span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- Projects -->
+        <div class="mt-8 flex flex-col gap-4">
+
+            <div class="flex items-center gap-3">
+                <div class="w-2.5 h-2.5 bg-blue-600 rounded-sm"></div>
+                <span class="text-black text-sm">Website redesign</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <div class="w-2.5 h-2.5 bg-green-500 rounded-sm"></div>
+                <span class="text-black text-sm">Mobile app</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <div class="w-2.5 h-2.5 bg-orange-500 rounded-sm"></div>
+                <span class="text-black text-sm">Marketing launch</span>
+            </div>
+
+        </div>
+
+
+        <!-- Profile Section -->
+        <div class="mt-auto border-t border-gray-300 pt-4">
+
+            <div class="flex items-center gap-3">
+
+                <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center">
+                    <span class="text-blue-600 font-semibold">AK</span>
+                </div>
+
+                <div class="flex-1">
+                    <p class="text-black text-sm font-semibold">Ayesha Khan</p>
+                    <p class="text-gray-400 text-xs">ayesha@ocyber.io</p>
+                </div>
+
+                <button type="button" class="cursor-pointer">
+                    <img src="./Images/more-horizontal.svg" alt="More options" class="w-5 h-5">
+                </button>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Main Section -->
+    <main class="flex-1 min-w-0">
+
+        <!-- Top Navbar -->
+        <header class="w-full">
+
+            <div class="flex items-center gap-6 py-3">
+
+                <div class="flex items-center gap-2 shrink-0">
+
+                    <span class="text-gray-500 font-medium">Ocyber Team</span>
+
+                    <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4">
+
+                    <span class="text-black font-semibold">Settings</span>
+
+                </div>
+
+
+                <div class="flex items-center gap-2 ml-auto">
+
+                    <div class="flex items-center gap-2 border border-gray-400 rounded-lg bg-white px-3 py-2 w-72">
+
+                        <img src="./Images/search.svg" alt="" class="w-5 h-5 shrink-0">
+
+                        <input type="text"
+                            id="searchInput"
+                            placeholder="Search tasks and project"
+                            class="w-full min-w-0 outline-none text-sm text-gray-700 placeholder:text-gray-400 bg-transparent">
+
+                        <button type="button"
+                            onclick="document.getElementById('searchInput').focus()"
+                            class="border border-gray-300 rounded px-2 py-1 text-xs text-gray-500 whitespace-nowrap">
+
+                            Ctrl K
+
+                        </button>
+
+                    </div>
+
+
+                    <button type="button" class="relative border border-gray-300 bg-white rounded-lg p-2">
+
+                        <img src="./Images/bell.svg" alt="Notifications" class="w-5 h-5">
+
+                        <span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
+
+                    </button>
+
+
+                    <button type="button" class="border border-gray-300 bg-white rounded-lg p-2">
+
+                        <img src="./Images/moon.svg" alt="Dark mode" class="w-5 h-5">
+
+                    </button>
+
+
+                    <button type="button" class="w-9 h-9 bg-gray-200 rounded-full flex items-center justify-center shrink-0">
+
+                        <span class="text-blue-600 font-semibold text-sm">AK</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Navbar Bottom Line -->
+            <div class="w-full border-b-2 border-gray-300"></div>
+
+        </header>
+
+
+        <!-- Settings Section -->
+        <section class="mt-7">
+
+            <!-- Settings Heading -->
+            <h1 class="text-2xl font-bold text-black mb-7">
+                Settings
+            </h1>
+
+
+            <div class="flex gap-6 items-start">
+
+
+                <!-- Left Settings Menu -->
+                <div class="w-48 shrink-0 flex flex-col gap-2">
+
+                    <button type="button"
+                        onclick="showSetting('Profile', this)"
+                        class="setting-tab w-full text-left px-4 py-3 rounded-lg bg-gray-200 text-blue-600 font-medium">
+
+                        Profile
+
+                    </button>
+
+
+                    <button type="button"
+                        onclick="showSetting('Notifications', this)"
+                        class="setting-tab w-full text-left px-4 py-3 rounded-lg text-gray-500 hover:bg-gray-200">
+
+                        Notifications
+
+                    </button>
+
+
+                    <button type="button"
+                        onclick="showSetting('Appearance', this)"
+                        class="setting-tab w-full text-left px-4 py-3 rounded-lg text-gray-500 hover:bg-gray-200">
+
+                        Appearance
+
+                    </button>
+
+
+                    <button type="button"
+                        onclick="showSetting('Team', this)"
+                        class="setting-tab w-full text-left px-4 py-3 rounded-lg text-gray-500 hover:bg-gray-200">
+
+                        Team
+
+                    </button>
+
+                </div>
+
+
+                <!-- Right Profile Box -->
+                <div class="flex-1 bg-white border border-gray-300 rounded-xl p-8 min-w-0">
+
+
+                    <!-- Profile Heading -->
+                    <h2 id="settingHeading" class="text-xl font-bold text-black mb-3">
+
+                        Profile
+
+                    </h2>
+
+
+                    <p class="text-sm text-gray-400 mb-6">
+
+                        This is how your team sees you
+
+                    </p>
+
+
+                    <div class="border-b border-gray-200 mb-7 mt-5"></div>
+
+
+                    <!-- Upload Photo -->
+                    <div class="flex items-center gap-4">
+
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center shrink-0">
+
+                            <span class="text-blue-600 font-bold text-xl">
+                                AK
+                            </span>
+
+                        </div>
+
+
+                        <div class="flex items-center gap-3 mt-5">
+
+                            <label class="bg-white border border-gray-300 rounded-lg px-4 py-3 text-sm font-medium text-black cursor-pointer hover:bg-gray-50">
+
+                                Upload photo
+
+                                <input type="file"
+                                    accept="image/png, image/jpeg"
+                                    class="hidden"
+                                    id="profilePhoto">
+
+                            </label>
+
+
+                            <span class="text-xs text-gray-400">
+
+                                PNG or JPG, max 2 MB
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="border-b border-gray-200 my-7 mt-5"></div>
+
+
+                    <!-- Profile Form -->
+                    <form id="profileForm">
+
+
+                        <!-- Full Name, Email, Job Title -->
+                        <div class="grid grid-cols-3 gap-5 mt-2">
+
+
+                            <!-- Full Name -->
+                            <div>
+
+                                <label class="block text-sm font-semibold text-black mb-3">
+
+                                    Full name
+
+                                </label>
+
+                                <input type="text"
+                                    placeholder="Enter your full name"
+                                    class="w-full border border-gray-300 rounded-lg px-3 py-3 text-sm outline-none focus:border-blue-500">
+
+                            </div>
+
+
+                            <!-- Email -->
+                            <div>
+
+                                <label class="block text-sm font-semibold text-black mb-3">
+
+                                    Email
+
+                                </label>
+
+                                <input type="email"
+                                    placeholder="Enter your email"
+                                    class="w-full border border-gray-300 rounded-lg px-3 py-3 text-sm outline-none focus:border-blue-500">
+
+                            </div>
+
+
+                            <!-- Job Title -->
+                            <div>
+
+                                <label class="block text-sm font-semibold text-black mb-3">
+
+                                    Job title
+
+                                </label>
+
+                                <input type="text"
+                                    placeholder="Enter your job title"
+                                    class="w-full border border-gray-300 rounded-lg px-3 py-3 text-sm outline-none focus:border-blue-500">
+
+                            </div>
+
+
+                        </div>
+
+
+                        <!-- Time Zone -->
+                        <div class="mt-8">
+
+                            <label class="block text-sm font-semibold text-black mb-3">
+
+                                Time zone
+
+                            </label>
+
+
+                            <div class="relative w-72">
+
+                                <select
+                                    id="timeZone"
+                                    class="appearance-none w-full bg-white border border-gray-300 rounded-lg px-4 py-3 pr-12 text-sm text-gray-700 outline-none focus:border-blue-500 cursor-pointer">
+
+                                    <option value="">Select time zone</option>
+
+                                    <option value="Pakistan Standard Time">
+                                        Pakistan Standard Time (UTC+05:00)
+                                    </option>
+
+                                    <option value="India Standard Time">
+                                        India Standard Time (UTC+05:30)
+                                    </option>
+
+                                    <option value="Dubai">
+                                        Dubai (UTC+04:00)
+                                    </option>
+
+                                    <option value="London">
+                                        London (UTC+00:00)
+                                    </option>
+
+                                    <option value="Eastern Time">
+                                        Eastern Time (UTC-05:00)
+                                    </option>
+
+                                    <option value="Pacific Time">
+                                        Pacific Time (UTC-08:00)
+                                    </option>
+
+                                </select>
+
+
+                                <!-- Chevron Down Right Side -->
+                               
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Bottom Line -->
+                        <div class="border-b border-gray-200 mt-5 mb-7"></div>
+
+
+                        <!-- Action Buttons -->
+                        <div class="flex justify-end gap-4 mt-2">
+
+
+                            <button type="reset"
+                                class="bg-white border border-gray-300 rounded-lg px-6 py-3 text-sm font-medium text-black hover:bg-gray-50">
+
+                                Cancel
+
+                            </button>
+
+
+                            <button type="submit"
+                                class="bg-blue-600 border border-blue-600 rounded-lg px-6 py-3 text-sm font-medium text-white hover:bg-blue-700">
+
+                                Save changes
+
+                            </button>
+
+
+                        </div>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- JavaScript -->
+<script>
+
+
+    // Settings Menu Selection
+
+    function showSetting(name, button) {
+
+        const tabs = document.querySelectorAll('.setting-tab');
+
+        tabs.forEach(tab => {
+
+            tab.classList.remove(
+                'bg-gray-200',
+                'text-blue-600',
+                'font-medium'
+            );
+
+            tab.classList.add('text-gray-500');
+
+        });
+
+
+        button.classList.remove('text-gray-500');
+
+        button.classList.add(
+            'bg-gray-200',
+            'text-blue-600',
+            'font-medium'
+        );
+
+
+        document.getElementById('settingHeading').textContent = name;
+
+    }
+
+
+    // Save Profile Changes
+
+    document.getElementById('profileForm').addEventListener('submit', function(event) {
+
+        event.preventDefault();
+
+        alert('Profile changes saved!');
+
+    });
+
+
+    // Upload Photo Size Check
+
+    document.getElementById('profilePhoto').addEventListener('change', function() {
+
+        const file = this.files[0];
+
+        if (file && file.size > 2 * 1024 * 1024) {
+
+            alert('Photo size must be maximum 2 MB.');
+
+            this.value = '';
+
+        }
+
+    });
+
+
+</script>
+
+</body>
+</html>

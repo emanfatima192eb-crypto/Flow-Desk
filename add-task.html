@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Task - FlowDesk</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-white min-h-screen flex items-center justify-center p-6">
+
+    <!-- Grey Background Box -->
+    <div class="bg-gray-200 w-full max-w-5xl rounded-xl p-8">
+
+        <!-- White Add Task Box -->
+        <main class="bg-white w-full max-w-3xl mx-auto rounded-xl shadow-lg p-6">
+
+        <!-- Header -->
+        <div class="flex items-center justify-between pb-4 border-b border-gray-200">
+            <h1 class="text-xl font-bold text-black">Add task</h1>
+
+            <a href="./dashboard.html"
+               class="text-gray-500 hover:text-black text-3xl leading-none">
+                &times;
+            </a>
+        </div>
+
+        <form id="taskForm">
+
+            <!-- Title -->
+            <div class="mt-5">
+                <label class="block text-sm font-semibold text-black mb-2">
+                    Title
+                </label>
+
+                <input
+                    type="text"
+                    placeholder="For example: Build login form"
+                    required
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm outline-none focus:border-blue-500">
+            </div>
+
+            <!-- Description -->
+            <div class="mt-4">
+                <label class="block text-sm font-semibold text-black mb-2">
+                    Description
+                </label>
+
+                <textarea
+                    rows="2"
+                    placeholder="Add details"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm outline-none resize-none focus:border-blue-500"></textarea>
+            </div>
+
+            <div class="border-t border-gray-200 my-5"></div>
+
+            <!-- Project and Status -->
+            <div class="grid grid-cols-2 gap-4">
+
+                <div>
+                    <label class="block text-sm font-semibold text-black mb-2">
+                        Project
+                    </label>
+
+                    <select class="w-full border border-gray-300 rounded-lg px-3 py-3 text-sm bg-white">
+                        <option>Website redesign</option>
+                        <option>Mobile app</option>
+                        <option>Marketing launch</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-black mb-2">
+                        Status
+                    </label>
+
+                    <select class="w-full border border-gray-300 rounded-lg px-3 py-3 text-sm bg-white">
+                        <option>To do</option>
+                        <option>In progress</option>
+                        <option>In review</option>
+                        <option>Done</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- Priority and Due Date -->
+            <div class="grid grid-cols-2 gap-4 mt-4">
+
+                <div>
+                    <label class="block text-sm font-semibold text-black mb-2">
+                        Priority
+                    </label>
+
+                    <select class="w-full border border-gray-300 rounded-lg px-3 py-3 text-sm bg-white">
+                        <option>Medium</option>
+                        <option>High</option>
+                        <option>Low</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-black mb-2">
+                        Due date
+                    </label>
+
+                    <input
+                        type="date"
+                        value="2026-12-24"
+                        class="w-full border border-gray-300 rounded-lg px-3 py-3 text-sm outline-none focus:border-blue-500">
+                </div>
+
+            </div>
+
+            <div class="border-t border-gray-200 my-5"></div>
+
+            <!-- Assignees -->
+            <div>
+                <label class="block text-sm font-semibold text-black mb-3">
+                    Assignees
+                </label>
+
+                <!-- Search -->
+                <div class="flex items-center gap-2 border border-gray-300 rounded-lg px-3 mb-3">
+                    <img src="./Images/search.svg" alt="" class="w-4 h-4">
+
+                    <input
+                        id="assigneeSearch"
+                        type="text"
+                        placeholder="Search people"
+                        class="w-full py-3 text-sm outline-none">
+                </div>
+
+                <!-- Ayesha -->
+                <label class="assignee flex items-center gap-3 p-3 rounded-lg hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="w-4 h-4 accent-blue-600">
+
+                    <div class="w-9 h-9 rounded-full bg-blue-100 flex items-center justify-center">
+                        <span class="text-blue-700 font-semibold text-sm">AK</span>
+                    </div>
+
+                    <span class="text-sm font-medium text-gray-800">
+                        Ayesha Khan
+                    </span>
+
+                    <span class="ml-auto text-xs text-gray-400">
+                        Member
+                    </span>
+                </label>
+
+                <!-- Hassan -->
+                <label class="assignee flex items-center gap-3 p-3 rounded-lg hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="w-4 h-4 accent-blue-600">
+
+                    <div class="w-9 h-9 rounded-full bg-black flex items-center justify-center">
+                        <span class="text-white font-semibold text-sm">HA</span>
+                    </div>
+
+                    <span class="text-sm font-medium text-gray-800">
+                        Hassan Adeel
+                    </span>
+
+                    <span class="ml-auto text-xs text-gray-400">
+                        Admin
+                    </span>
+                </label>
+
+                <!-- Usama -->
+                <label class="assignee flex items-center gap-3 p-3 rounded-lg hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="w-4 h-4 accent-blue-600">
+
+                    <div class="w-9 h-9 rounded-full bg-blue-600 flex items-center justify-center">
+                        <span class="text-white font-semibold text-sm">UL</span>
+                    </div>
+
+                    <span class="text-sm font-medium text-gray-800">
+                        Usama Liaqat
+                    </span>
+
+                    <span class="ml-auto text-xs text-gray-400">
+                        Owner
+                    </span>
+                </label>
+
+            </div>
+
+            <div class="border-t border-gray-200 my-5"></div>
+
+            <!-- Buttons -->
+            <div class="flex justify-end gap-3">
+
+                <a href="./dashboard.html"
+                   class="border border-gray-300 text-gray-700 px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-gray-50">
+                    Cancel
+                </a>
+
+                <button
+                    type="submit"
+                    class="bg-blue-600 text-white px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-blue-700">
+                    Create task
+                </button>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <script>
+        const searchInput = document.getElementById("assigneeSearch");
+        const assignees = document.querySelectorAll(".assignee");
+
+        searchInput.addEventListener("input", function () {
+            const searchText = this.value.toLowerCase();
+
+            assignees.forEach(function (person) {
+                const name = person.textContent.toLowerCase();
+
+                person.style.display = name.includes(searchText)
+                    ? "flex"
+                    : "none";
+            });
+        });
+
+        document.getElementById("taskForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            alert("Task form submitted!");
+        });
+    </script>
+
+</body>
+</html>

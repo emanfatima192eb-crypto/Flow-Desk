@@ -216,9 +216,17 @@
                 </div>
 
                 <div class="flex flex-wrap items-center gap-3">
-                    <button type="button" id="newProjectButton" onclick="window.location.href='./project.html'" class="bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 text-black dark:text-white font-medium px-5 py-2.5 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 cursor-pointer">New Project</button>
+<button type="button" id="newProjectButton"
+    onclick="window.location.href='./project.html'"
+    class="bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 text-black dark:text-white font-medium px-5 py-2.5 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 cursor-pointer">
+    New Project
+</button>
 
-                    <button type="button" id="addTaskButton" onclick="window.location.href='./add-task.html'" class="bg-blue-600 text-white px-4 py-2 rounded-lg cursor-pointer hover:bg-blue-700">+ Add task</button>
+<button type="button" id="addTaskButton"
+    onclick="window.location.href='./add-task.html'"
+    class="bg-blue-600 text-white px-4 py-2 rounded-lg cursor-pointer hover:bg-blue-700">
+    + Add task
+</button>
                 </div>
             </div>
 
@@ -233,6 +241,7 @@
                     <h2 id="openTasksCount" class="text-3xl font-bold text-black dark:text-white mt-4">24</h2>
                     <p class="text-gray-500 text-xs mt-2">6 more than last week</p>
                 </div>
+
 
                 <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
                     <div class="flex items-center justify-between">
@@ -573,15 +582,21 @@
 
     // Task Completion
     function updateTaskCounts() {
-        const checkboxes = taskList.querySelectorAll(".task-checkbox");
-        const completed = Array.from(checkboxes).filter(item => item.checked).length;
+    const checkboxes = taskList.querySelectorAll(".task-checkbox");
 
-        document.getElementById("openTasksCount").textContent =
-            Math.max(0, 24 - completed);
+    const totalTasks = checkboxes.length;
 
-        document.getElementById("completedTasksCount").textContent =
-            18 + completed;
-    }
+    const completed = Array.from(checkboxes).filter(
+        checkbox => checkbox.checked
+    ).length;
+
+    const openTasks = totalTasks - completed;
+
+    document.getElementById("openTasksCount").textContent = openTasks;
+
+    document.getElementById("completedTasksCount").textContent =
+        completed;
+}
 
     function updateTaskStyle(checkbox) {
         const row = checkbox.closest(".task-row");
@@ -603,8 +618,7 @@
 
             const row = event.target.closest(".task-row");
             const title = row.querySelector(".task-title").textContent;
-            const savedTask = savedTasks.find(task => task.name === title);
-
+           const savedTask = savedTasks.find(task => task.title === title);
             if (savedTask) {
                 savedTask.completed = event.target.checked;
                 saveTasks();
@@ -631,7 +645,7 @@
 
             const title = document.createElement("p");
             title.className = "task-title text-black dark:text-white text-sm font-semibold break-words";
-            title.textContent = task.name;
+          title.textContent = task.title;
 
             const project = document.createElement("p");
             project.className = "text-gray-400 text-xs mt-1";
@@ -686,105 +700,6 @@
     renderSavedTasks();
     renderSavedProjects();
 
-    // Add New Project
-    document.getElementById("newProjectButton").addEventListener("click", function () {
-        const name = prompt("Enter project name:");
-
-        if (!name || !name.trim()) return;
-
-        const projectName = name.trim();
-
-        if (
-            savedProjects.some(item => item.toLowerCase() === projectName.toLowerCase()) ||
-            Array.from(projectList.querySelectorAll(".project-item span"))
-                .some(item => item.textContent.toLowerCase() === projectName.toLowerCase())
-        ) {
-            alert("This project already exists.");
-            return;
-        }
-
-        savedProjects.push(projectName);
-        saveProjects();
-
-        const project = document.createElement("div");
-        project.className = "flex items-center gap-3 project-item";
-
-        const dot = document.createElement("div");
-        dot.className = "w-2.5 h-2.5 bg-blue-600 rounded-sm";
-
-        const title = document.createElement("span");
-        title.className = "text-black dark:text-white text-sm";
-        title.textContent = projectName;
-
-        project.append(dot, title);
-        projectList.appendChild(project);
-
-        alert("Project added successfully!");
-    });
-
-    // Add New Task
-    document.getElementById("addTaskButton").addEventListener("click", function () {
-        const name = prompt("Enter task name:");
-
-        if (!name || !name.trim()) return;
-
-        const taskName = name.trim();
-
-        const task = {
-            name: taskName,
-            project: "New task",
-            priority: "Medium",
-            dueDate: "Today",
-            completed: false
-        };
-
-        savedTasks.push(task);
-        saveTasks();
-
-        const row = document.createElement("div");
-
-        row.className =
-            "task-row w-full flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-3 p-3 sm:p-4 border-b border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700";
-
-        const checkbox = document.createElement("input");
-        checkbox.type = "checkbox";
-        checkbox.className =
-            "task-checkbox w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0";
-
-        const details = document.createElement("div");
-        details.className = "flex-1 min-w-0";
-
-        const title = document.createElement("p");
-        title.className = "task-title text-black dark:text-white text-sm font-semibold break-words";
-        title.textContent = taskName;
-
-        const project = document.createElement("p");
-        project.className = "text-gray-400 text-xs mt-1";
-        project.textContent = "New task";
-
-        details.append(title, project);
-
-        const dot = document.createElement("span");
-        dot.className =
-            "w-2.5 h-2.5 " + getPriorityColor(task.priority) + " rounded-full shrink-0";
-
-        const priority = document.createElement("span");
-        priority.className = "text-black dark:text-white text-sm font-medium";
-        priority.textContent = task.priority;
-
-        const date = document.createElement("span");
-        date.className = "task-due-date text-gray-400 text-sm";
-        date.textContent = task.dueDate;
-
-        row.append(checkbox, details, dot, priority, date);
-        taskList.appendChild(row);
-
-        updateTaskCounts();
-        updateDueTodayCount();
-        applySearch();
-
-        alert("Task added successfully!");
-    });
 
     // Search Shortcut
     document.addEventListener("keydown", function (event) {

@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -56,19 +57,19 @@
                 <span>Dashboard</span>
             </a>
 
-            <a href="./board.html" class="flex items-center gap-3 p-2 rounded-lg border border-transparent text-gray-500 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 hover:text-blue-600">
+            <a href="./board.html" class="flex items-center gap-3 p-2 rounded-lg border border-transparent text-gray-500 dark:text-gray-300 hover:border-gray-300 dark:hover:border-gray-600 hover:bg-gray-200 dark:hover:bg-gray-700 hover:text-blue-600">
                 <img src="./Images/board.svg" alt="" class="w-5 h-5">
                 <span>Board</span>
                 <span class="ml-auto text-xs">24</span>
             </a>
 
-            <a href="./project.html" class="flex items-center gap-3 p-2 rounded-lg border border-transparent text-gray-500 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 hover:text-blue-600">
+            <a href="./project.html" class="flex items-center gap-3 p-2 rounded-lg border border-transparent text-gray-500 dark:text-gray-300 hover:border-gray-300 dark:hover:border-gray-600 hover:bg-gray-200 dark:hover:bg-gray-700 hover:text-blue-600">
                 <img src="./Images/folder.svg" alt="" class="w-5 h-5">
                 <span>Project</span>
                 <span class="ml-auto text-xs">9</span>
             </a>
 
-            <a href="./inbox.html" class="flex items-center gap-3 p-2 rounded-lg border border-transparent text-gray-500 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 hover:text-blue-600">
+            <a href="./inbox.html" class="flex items-center gap-3 p-2 rounded-lg border border-transparent text-gray-500 dark:text-gray-300 hover:border-gray-300 dark:hover:border-gray-600 hover:bg-gray-200 dark:hover:bg-gray-700 hover:text-blue-600">
                 <img src="./Images/inbox.svg" alt="" class="w-5 h-5">
                 <span>Inbox</span>
                 <span class="ml-auto text-xs">3</span>
@@ -239,7 +240,7 @@
                         <div class="w-3 h-3 bg-orange-500 rounded-full"></div>
                     </div>
                     <h2 class="text-3xl font-bold text-black dark:text-white mt-4">7</h2>
-                    <p class="text-gray-500 text-xs mt-2">2 due today</p>
+                    <p id="dueTodayText" class="text-gray-500 text-xs mt-2">3 due today</p>
                 </div>
 
                 <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
@@ -262,7 +263,7 @@
             </div>
 
             <!-- Tasks and Activity -->
-           <div class="flex flex-col xl:flex-row xl:items-start items-stretch gap-4 mt-6">
+            <div class="flex flex-col xl:flex-row xl:items-start items-stretch gap-4 mt-6">
 
                 <!-- My Tasks -->
                 <div id="myTasksCard" class="w-full xl:w-[46%] min-w-0 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl">
@@ -285,8 +286,8 @@
                             </div>
                             <span class="w-3 h-3 bg-red-500 rounded-full shrink-0"></span>
                             <span class="text-black dark:text-white text-sm font-medium">High</span>
-                            <span class="text-gray-400 text-sm">Today</span>
-                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4">
+                            <span class="task-due-date text-gray-400 text-sm">Today</span>
+                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4 rotate-180">
                         </div>
 
                         <!-- Task 2 -->
@@ -298,21 +299,21 @@
                             </div>
                             <span class="w-3 h-3 bg-red-500 rounded-full shrink-0"></span>
                             <span class="text-black dark:text-white text-sm font-medium">High</span>
-                            <span class="text-gray-400 text-sm">Today</span>
-                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4">
+                            <span class="task-due-date text-gray-400 text-sm">Today</span>
+                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4 rotate-180">
                         </div>
 
                         <!-- Task 3 -->
                         <div class="task-row w-full flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-3 p-3 sm:p-4 border-b border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700">
-                            <input type="checkbox" class="task-checkbox w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
+                            <input type="checkbox" class="task-checkbox w-4 h-4 accent-blue-600 rounded-full shrink-0">
                             <div class="flex-1 min-w-0">
                                 <p class="task-title text-black dark:text-white text-sm font-semibold break-words">Update mobile layout</p>
                                 <p class="text-gray-400 text-xs mt-1">Mobile app</p>
                             </div>
                             <span class="w-2.5 h-2.5 bg-orange-500 rounded-full shrink-0"></span>
                             <span class="text-black dark:text-white text-sm font-medium">Medium</span>
-                            <span class="text-gray-400 text-sm">Today</span>
-                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4">
+                            <span class="task-due-date text-gray-400 text-sm">Today</span>
+                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4 rotate-180">
                         </div>
 
                         <!-- Task 4 -->
@@ -324,8 +325,8 @@
                             </div>
                             <span class="w-2.5 h-2.5 bg-orange-500 rounded-full shrink-0"></span>
                             <span class="text-black dark:text-white text-sm font-medium">Medium</span>
-                            <span class="text-gray-400 text-sm">Tomorrow</span>
-                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4">
+                            <span class="task-due-date text-gray-400 text-sm">Tomorrow</span>
+                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4 rotate-180">
                         </div>
 
                         <!-- Task 5 -->
@@ -337,15 +338,15 @@
                             </div>
                             <span class="w-2.5 h-2.5 bg-green-500 rounded-full shrink-0"></span>
                             <span class="text-black dark:text-white text-sm font-medium">Low</span>
-                            <span class="text-gray-400 text-sm">Tomorrow</span>
-                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4">
+                            <span class="task-due-date text-gray-400 text-sm">Tomorrow</span>
+                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4 rotate-180">
                         </div>
 
                     </div>
                 </div>
 
                 <!-- Activity -->
-               <div class="w-full xl:w-[46%] min-w-0 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-3 self-start">
+                <div class="w-full xl:w-[46%] min-w-0 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-3 self-start">
                     <h2 class="text-lg font-bold text-black dark:text-white">Activity</h2>
                     <div class="border-b border-gray-200 dark:border-gray-700 mt-4 mb-5"></div>
 
@@ -520,6 +521,27 @@
         localStorage.setItem("flowdeskProjects", JSON.stringify(savedProjects));
     }
 
+    // Priority Colors
+    function getPriorityColor(priority) {
+        const colors = {
+            High: "bg-red-500",
+            Medium: "bg-orange-500",
+            Low: "bg-green-500"
+        };
+
+        return colors[priority] || colors.Medium;
+    }
+
+    // Due Today Count
+    function updateDueTodayCount() {
+        const todayTasks = Array.from(
+            taskList.querySelectorAll(".task-due-date")
+        ).filter(date => date.textContent.trim() === "Today").length;
+
+        document.getElementById("dueTodayText").textContent =
+            todayTasks + " due today";
+    }
+
     // Sidebar Toggle
     function toggleSidebar() {
         document.getElementById("sidebar").classList.toggle("hidden");
@@ -617,16 +639,19 @@
 
             details.append(title, project);
 
+            const taskPriority = task.priority || "Medium";
+
             const dot = document.createElement("span");
-            dot.className = "w-2.5 h-2.5 bg-orange-500 rounded-full shrink-0";
+            dot.className =
+                "w-2.5 h-2.5 " + getPriorityColor(taskPriority) + " rounded-full shrink-0";
 
             const priority = document.createElement("span");
             priority.className = "text-black dark:text-white text-sm font-medium";
-            priority.textContent = "Medium";
+            priority.textContent = taskPriority;
 
             const date = document.createElement("span");
-            date.className = "text-gray-400 text-sm";
-            date.textContent = "Today";
+            date.className = "task-due-date text-gray-400 text-sm";
+            date.textContent = task.dueDate || "Today";
 
             row.append(checkbox, details, dot, priority, date);
             taskList.appendChild(row);
@@ -637,6 +662,7 @@
         });
 
         updateTaskCounts();
+        updateDueTodayCount();
     }
 
     // Restore Saved Projects
@@ -707,6 +733,8 @@
         const task = {
             name: taskName,
             project: "New task",
+            priority: "Medium",
+            dueDate: "Today",
             completed: false
         };
 
@@ -737,20 +765,22 @@
         details.append(title, project);
 
         const dot = document.createElement("span");
-        dot.className = "w-2.5 h-2.5 bg-orange-500 rounded-full shrink-0";
+        dot.className =
+            "w-2.5 h-2.5 " + getPriorityColor(task.priority) + " rounded-full shrink-0";
 
         const priority = document.createElement("span");
         priority.className = "text-black dark:text-white text-sm font-medium";
-        priority.textContent = "Medium";
+        priority.textContent = task.priority;
 
         const date = document.createElement("span");
-        date.className = "text-gray-400 text-sm";
-        date.textContent = "Today";
+        date.className = "task-due-date text-gray-400 text-sm";
+        date.textContent = task.dueDate;
 
         row.append(checkbox, details, dot, priority, date);
         taskList.appendChild(row);
 
         updateTaskCounts();
+        updateDueTodayCount();
         applySearch();
 
         alert("Task added successfully!");

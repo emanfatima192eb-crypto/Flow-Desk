@@ -82,22 +82,7 @@
         </nav>
 
         <!-- Projects -->
-        <div id="projectList" class="mt-8 flex flex-col gap-4">
-            <div class="flex items-center gap-3 project-item">
-                <div class="w-2.5 h-2.5 bg-blue-600 rounded-sm"></div>
-                <span class="text-black dark:text-white text-sm">Website redesign</span>
-            </div>
-
-            <div class="flex items-center gap-3 project-item">
-                <div class="w-2.5 h-2.5 bg-green-500 rounded-sm"></div>
-                <span class="text-black dark:text-white text-sm">Mobile app</span>
-            </div>
-
-            <div class="flex items-center gap-3 project-item">
-                <div class="w-2.5 h-2.5 bg-orange-500 rounded-sm"></div>
-                <span class="text-black dark:text-white text-sm">Marketing launch</span>
-            </div>
-        </div>
+        <div id="projectList" class="mt-8 flex flex-col gap-4"></div>
 
         <!-- Profile -->
         <div class="mt-auto border-t border-gray-300 dark:border-gray-700 pt-4 relative">
@@ -216,17 +201,13 @@
                 </div>
 
                 <div class="flex flex-wrap items-center gap-3">
-<button type="button" id="newProjectButton"
-    onclick="window.location.href='./project.html'"
-    class="bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 text-black dark:text-white font-medium px-5 py-2.5 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 cursor-pointer">
-    New Project
-</button>
+                    <button type="button" id="newProjectButton" onclick="window.location.href='./project.html'" class="bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 text-black dark:text-white font-medium px-5 py-2.5 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 cursor-pointer">
+                        New Project
+                    </button>
 
-<button type="button" id="addTaskButton"
-    onclick="window.location.href='./add-task.html'"
-    class="bg-blue-600 text-white px-4 py-2 rounded-lg cursor-pointer hover:bg-blue-700">
-    + Add task
-</button>
+                    <button type="button" id="addTaskButton" onclick="window.location.href='./add-task.html'" class="bg-blue-600 text-white px-4 py-2 rounded-lg cursor-pointer hover:bg-blue-700">
+                        + Add task
+                    </button>
                 </div>
             </div>
 
@@ -241,7 +222,6 @@
                     <h2 id="openTasksCount" class="text-3xl font-bold text-black dark:text-white mt-4">24</h2>
                     <p class="text-gray-500 text-xs mt-2">6 more than last week</p>
                 </div>
-
 
                 <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5">
                     <div class="flex items-center justify-between">
@@ -284,74 +264,7 @@
 
                     <div class="border-b border-gray-200 dark:border-gray-700"></div>
 
-                    <div id="taskList">
-
-                        <!-- Task 1 -->
-                        <div class="task-row w-full flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-3 p-3 sm:p-4 border-b border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700">
-                            <input type="checkbox" class="task-checkbox w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
-                            <div class="flex-1 min-w-0">
-                                <p class="task-title text-black dark:text-white text-sm font-semibold break-words">Build Kanban drag and drop</p>
-                                <p class="text-gray-400 text-xs mt-1">Website redesign</p>
-                            </div>
-                            <span class="w-3 h-3 bg-red-500 rounded-full shrink-0"></span>
-                            <span class="text-black dark:text-white text-sm font-medium">High</span>
-                            <span class="task-due-date text-gray-400 text-sm">Today</span>
-                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4 rotate-180">
-                        </div>
-
-                        <!-- Task 2 -->
-                        <div class="task-row w-full flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-3 p-3 sm:p-4 border-b border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700">
-                            <input type="checkbox" class="task-checkbox w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
-                            <div class="flex-1 min-w-0">
-                                <p class="task-title text-black dark:text-white text-sm font-semibold break-words">Create login page</p>
-                                <p class="text-gray-400 text-xs mt-1">Website redesign</p>
-                            </div>
-                            <span class="w-3 h-3 bg-red-500 rounded-full shrink-0"></span>
-                            <span class="text-black dark:text-white text-sm font-medium">High</span>
-                            <span class="task-due-date text-gray-400 text-sm">Today</span>
-                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4 rotate-180">
-                        </div>
-
-                        <!-- Task 3 -->
-                        <div class="task-row w-full flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-3 p-3 sm:p-4 border-b border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700">
-                            <input type="checkbox" class="task-checkbox w-4 h-4 accent-blue-600 rounded-full shrink-0">
-                            <div class="flex-1 min-w-0">
-                                <p class="task-title text-black dark:text-white text-sm font-semibold break-words">Update mobile layout</p>
-                                <p class="text-gray-400 text-xs mt-1">Mobile app</p>
-                            </div>
-                            <span class="w-2.5 h-2.5 bg-orange-500 rounded-full shrink-0"></span>
-                            <span class="text-black dark:text-white text-sm font-medium">Medium</span>
-                            <span class="task-due-date text-gray-400 text-sm">Today</span>
-                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4 rotate-180">
-                        </div>
-
-                        <!-- Task 4 -->
-                        <div class="task-row w-full flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-3 p-3 sm:p-4 border-b border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700">
-                            <input type="checkbox" class="task-checkbox w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
-                            <div class="flex-1 min-w-0">
-                                <p class="task-title text-black dark:text-white text-sm font-semibold break-words">Design dashboard</p>
-                                <p class="text-gray-400 text-xs mt-1">Website redesign</p>
-                            </div>
-                            <span class="w-2.5 h-2.5 bg-orange-500 rounded-full shrink-0"></span>
-                            <span class="text-black dark:text-white text-sm font-medium">Medium</span>
-                            <span class="task-due-date text-gray-400 text-sm">Tomorrow</span>
-                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4 rotate-180">
-                        </div>
-
-                        <!-- Task 5 -->
-                        <div class="task-row w-full flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-3 p-3 sm:p-4 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-b-xl">
-                            <input type="checkbox" class="task-checkbox w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0">
-                            <div class="flex-1 min-w-0">
-                                <p class="task-title text-black dark:text-white text-sm font-semibold break-words">Review project tasks</p>
-                                <p class="text-gray-400 text-xs mt-1">Marketing launch</p>
-                            </div>
-                            <span class="w-2.5 h-2.5 bg-green-500 rounded-full shrink-0"></span>
-                            <span class="text-black dark:text-white text-sm font-medium">Low</span>
-                            <span class="task-due-date text-gray-400 text-sm">Tomorrow</span>
-                            <img src="./Images/chevron-right.svg" alt="" class="w-4 h-4 rotate-180">
-                        </div>
-
-                    </div>
+                    <div id="taskList"></div>
                 </div>
 
                 <!-- Activity -->
@@ -513,9 +426,55 @@
 
 <!-- JavaScript -->
 <script>
-    // LocalStorage Data
+
+    // Default Data
+    const defaultTasks = [
+        {
+            title: "Build Kanban drag and drop",
+            project: "Website redesign",
+            priority: "High",
+            dueDate: "Today",
+            completed: false
+        },
+        {
+            title: "Create login page",
+            project: "Website redesign",
+            priority: "High",
+            dueDate: "Today",
+            completed: false
+        },
+        {
+            title: "Update mobile layout",
+            project: "Mobile app",
+            priority: "Medium",
+            dueDate: "Today",
+            completed: false
+        },
+        {
+            title: "Design dashboard",
+            project: "Website redesign",
+            priority: "Medium",
+            dueDate: "Tomorrow",
+            completed: false
+        },
+        {
+            title: "Review project tasks",
+            project: "Marketing launch",
+            priority: "Low",
+            dueDate: "Tomorrow",
+            completed: false
+        }
+    ];
+
+     const defaultProjects = [
+    "Website redesign",
+    "Mobile app",
+    "Marketing launch"
+];
+
     let savedTasks = JSON.parse(localStorage.getItem("flowdeskTasks")) || [];
-    let savedProjects = JSON.parse(localStorage.getItem("flowdeskProjects")) || [];
+   let savedProjects = [];
+localStorage.setItem("flowdeskProjects", JSON.stringify(savedProjects));
 
     const taskList = document.getElementById("taskList");
     const projectList = document.getElementById("projectList");
@@ -541,14 +500,247 @@
         return colors[priority] || colors.Medium;
     }
 
-    // Due Today Count
+    // Create Task Row
+    function createTaskRow(task) {
+
+        const row = document.createElement("div");
+
+        row.className =
+            "task-row w-full flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-3 p-3 sm:p-4 border-b border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700";
+
+        const checkbox = document.createElement("input");
+
+        checkbox.type = "checkbox";
+        checkbox.checked = task.completed || false;
+
+        checkbox.className =
+            "task-checkbox w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0";
+
+        const details = document.createElement("div");
+        details.className = "flex-1 min-w-0";
+
+        const title = document.createElement("p");
+
+        title.className =
+            "task-title text-black dark:text-white text-sm font-semibold break-words";
+
+        title.textContent = task.title;
+
+        const project = document.createElement("p");
+
+        project.className = "text-gray-400 text-xs mt-1";
+        project.textContent = task.project || "New task";
+
+        details.append(title, project);
+
+        const dot = document.createElement("span");
+
+        dot.className =
+            "w-2.5 h-2.5 " +
+            getPriorityColor(task.priority || "Medium") +
+            " rounded-full shrink-0";
+
+        const priority = document.createElement("span");
+
+        priority.className =
+            "text-black dark:text-white text-sm font-medium";
+
+        priority.textContent = task.priority || "Medium";
+
+        const date = document.createElement("span");
+
+        date.className = "task-due-date text-gray-400 text-sm";
+        date.textContent = task.dueDate || "Today";
+
+        const arrow = document.createElement("img");
+
+        arrow.src = "./Images/chevron-right.svg";
+        arrow.alt = "";
+        arrow.className = "w-4 h-4 rotate-180";
+
+        row.append(checkbox, details, dot, priority, date, arrow);
+
+        if (task.completed) {
+            updateTaskStyle(checkbox);
+        }
+
+        return row;
+    }
+
+    // Render Tasks
+    function renderTasks() {
+
+        taskList.innerHTML = "";
+
+        const allTasks = [...defaultTasks, ...savedTasks];
+
+        allTasks.forEach(task => {
+            taskList.appendChild(createTaskRow(task));
+        });
+
+        updateTaskCounts();
+        updateDueTodayCount();
+    }
+
+    // Create Project Row
+    function createProjectRow(name) {
+
+        const project = document.createElement("div");
+
+        project.className = "flex items-center gap-3 project-item";
+
+        const dot = document.createElement("div");
+
+        const projectColors = {
+    "Website redesign": "bg-blue-600",
+    "Mobile app": "bg-green-500",
+    "Marketing launch": "bg-orange-500"
+};
+
+dot.className = "w-2.5 h-2.5 " +
+    (projectColors[name] || "bg-blue-600") +
+    " rounded-sm";
+
+        const title = document.createElement("span");
+
+        title.className = "text-black dark:text-white text-sm";
+        title.textContent = name;
+
+        project.append(dot, title);
+
+        return project;
+    }
+
+    // Render Projects
+    function renderProjects() {
+
+        projectList.innerHTML = "";
+
+        const allProjects = [...defaultProjects, ...savedProjects];
+
+        allProjects.forEach(name => {
+            projectList.appendChild(createProjectRow(name));
+        });
+    }
+
+    // Update Due Today Count
     function updateDueTodayCount() {
+
         const todayTasks = Array.from(
             taskList.querySelectorAll(".task-due-date")
         ).filter(date => date.textContent.trim() === "Today").length;
 
         document.getElementById("dueTodayText").textContent =
             todayTasks + " due today";
+    }
+
+    // Update Task Counts
+    function updateTaskCounts() {
+
+        const checkboxes = taskList.querySelectorAll(".task-checkbox");
+
+        const totalTasks = checkboxes.length;
+
+        const completed = Array.from(checkboxes).filter(
+            checkbox => checkbox.checked
+        ).length;
+
+        const openTasks = totalTasks - completed;
+
+        document.getElementById("openTasksCount").textContent = openTasks;
+
+        document.getElementById("completedTasksCount").textContent =
+            completed;
+    }
+
+    // Update Task Style
+    function updateTaskStyle(checkbox) {
+
+        const row = checkbox.closest(".task-row");
+        const title = row.querySelector(".task-title");
+
+        if (checkbox.checked) {
+
+            title.classList.add("line-through", "text-gray-400");
+
+            title.classList.remove(
+                "text-black",
+                "dark:text-white"
+            );
+
+        } else {
+
+            title.classList.remove(
+                "line-through",
+                "text-gray-400"
+            );
+
+            title.classList.add(
+                "text-black",
+                "dark:text-white"
+            );
+        }
+    }
+
+    // Save Task Completion
+    function handleTaskChange(event) {
+
+        if (!event.target.classList.contains("task-checkbox")) {
+            return;
+        }
+
+        const checkbox = event.target;
+
+        updateTaskStyle(checkbox);
+        updateTaskCounts();
+
+        const row = checkbox.closest(".task-row");
+
+        const title = row.querySelector(".task-title").textContent;
+
+        const task = savedTasks.find(item => item.title === title);
+
+        if (task) {
+            task.completed = checkbox.checked;
+            saveTasks();
+        } else {
+            const defaultTask = defaultTasks.find(
+                item => item.title === title
+            );
+
+            if (defaultTask) {
+                defaultTask.completed = checkbox.checked;
+                saveDefaultTasks();
+            }
+        }
+    }
+
+    // Save Default Task Completion
+    function saveDefaultTasks() {
+
+        localStorage.setItem(
+            "flowdeskDefaultTasks",
+            JSON.stringify(defaultTasks)
+        );
+    }
+
+    // Load Default Task Completion
+    const storedDefaultTasks = JSON.parse(
+        localStorage.getItem("flowdeskDefaultTasks")
+    );
+
+    if (storedDefaultTasks) {
+
+        storedDefaultTasks.forEach(storedTask => {
+
+            const task = defaultTasks.find(
+                item => item.title === storedTask.title
+            );
+
+            if (task) {
+                task.completed = storedTask.completed;
+            }
+        });
     }
 
     // Sidebar Toggle
@@ -562,12 +754,15 @@
     }
 
     function selectWorkspace(name) {
+
         document.getElementById("workspaceName").textContent = name;
+
         document.getElementById("workspaceMenu").classList.add("hidden");
     }
 
     // Dark Mode
     document.getElementById("darkModeButton").addEventListener("click", function () {
+
         document.body.classList.toggle("dark");
 
         localStorage.setItem(
@@ -580,130 +775,20 @@
         document.body.classList.add("dark");
     }
 
-    // Task Completion
-    function updateTaskCounts() {
-    const checkboxes = taskList.querySelectorAll(".task-checkbox");
+    // Task Checkbox Event
+    taskList.addEventListener("change", handleTaskChange);
 
-    const totalTasks = checkboxes.length;
-
-    const completed = Array.from(checkboxes).filter(
-        checkbox => checkbox.checked
-    ).length;
-
-    const openTasks = totalTasks - completed;
-
-    document.getElementById("openTasksCount").textContent = openTasks;
-
-    document.getElementById("completedTasksCount").textContent =
-        completed;
-}
-
-    function updateTaskStyle(checkbox) {
-        const row = checkbox.closest(".task-row");
-        const title = row.querySelector(".task-title");
-
-        if (checkbox.checked) {
-            title.classList.add("line-through", "text-gray-400");
-            title.classList.remove("text-black", "dark:text-white");
-        } else {
-            title.classList.remove("line-through", "text-gray-400");
-            title.classList.add("text-black", "dark:text-white");
-        }
-    }
-
-    taskList.addEventListener("change", function (event) {
-        if (event.target.classList.contains("task-checkbox")) {
-            updateTaskStyle(event.target);
-            updateTaskCounts();
-
-            const row = event.target.closest(".task-row");
-            const title = row.querySelector(".task-title").textContent;
-           const savedTask = savedTasks.find(task => task.title === title);
-            if (savedTask) {
-                savedTask.completed = event.target.checked;
-                saveTasks();
-            }
-        }
-    });
-
-    // Restore Saved Tasks
-    function renderSavedTasks() {
-        savedTasks.forEach(task => {
-            const row = document.createElement("div");
-
-            row.className =
-                "task-row w-full flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-3 p-3 sm:p-4 border-b border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700";
-
-            const checkbox = document.createElement("input");
-            checkbox.type = "checkbox";
-            checkbox.checked = task.completed;
-            checkbox.className =
-                "task-checkbox w-4 h-4 accent-blue-600 rounded cursor-pointer shrink-0";
-
-            const details = document.createElement("div");
-            details.className = "flex-1 min-w-0";
-
-            const title = document.createElement("p");
-            title.className = "task-title text-black dark:text-white text-sm font-semibold break-words";
-          title.textContent = task.title;
-
-            const project = document.createElement("p");
-            project.className = "text-gray-400 text-xs mt-1";
-            project.textContent = task.project || "New task";
-
-            details.append(title, project);
-
-            const taskPriority = task.priority || "Medium";
-
-            const dot = document.createElement("span");
-            dot.className =
-                "w-2.5 h-2.5 " + getPriorityColor(taskPriority) + " rounded-full shrink-0";
-
-            const priority = document.createElement("span");
-            priority.className = "text-black dark:text-white text-sm font-medium";
-            priority.textContent = taskPriority;
-
-            const date = document.createElement("span");
-            date.className = "task-due-date text-gray-400 text-sm";
-            date.textContent = task.dueDate || "Today";
-
-            row.append(checkbox, details, dot, priority, date);
-            taskList.appendChild(row);
-
-            if (task.completed) {
-                updateTaskStyle(checkbox);
-            }
-        });
-
-        updateTaskCounts();
-        updateDueTodayCount();
-    }
-
-    // Restore Saved Projects
-    function renderSavedProjects() {
-        savedProjects.forEach(name => {
-            const project = document.createElement("div");
-            project.className = "flex items-center gap-3 project-item";
-
-            const dot = document.createElement("div");
-            dot.className = "w-2.5 h-2.5 bg-blue-600 rounded-sm";
-
-            const title = document.createElement("span");
-            title.className = "text-black dark:text-white text-sm";
-            title.textContent = name;
-
-            project.append(dot, title);
-            projectList.appendChild(project);
-        });
-    }
-
-    renderSavedTasks();
-    renderSavedProjects();
-
+    // Render All Tasks and Projects
+    renderTasks();
+    renderProjects();
 
     // Search Shortcut
     document.addEventListener("keydown", function (event) {
-        if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+
+        if (
+            (event.ctrlKey || event.metaKey) &&
+            event.key.toLowerCase() === "k"
+        ) {
             event.preventDefault();
             searchInput.focus();
         }
@@ -716,15 +801,18 @@
 
     // Search Tasks and Projects
     function applySearch() {
+
         const value = searchInput.value.toLowerCase().trim();
 
         document.querySelectorAll(".task-row").forEach(row => {
+
             row.style.display = row.textContent.toLowerCase().includes(value)
                 ? "flex"
                 : "none";
         });
 
         document.querySelectorAll(".project-item").forEach(project => {
+
             project.style.display = project.textContent.toLowerCase().includes(value)
                 ? "flex"
                 : "none";
@@ -735,28 +823,39 @@
 
     // Notifications
     document.getElementById("notificationButton").addEventListener("click", function (event) {
+
         event.stopPropagation();
+
         closeMenus("notificationMenu");
+
         document.getElementById("notificationMenu").classList.toggle("hidden");
     });
 
     // Profile Menu
     document.getElementById("profileButton").addEventListener("click", function (event) {
+
         event.stopPropagation();
+
         closeMenus("profileMenu");
+
         document.getElementById("profileMenu").classList.toggle("hidden");
     });
 
     // Three Dots Menu
     document.getElementById("moreButton").addEventListener("click", function (event) {
+
         event.stopPropagation();
+
         closeMenus("moreMenu");
+
         document.getElementById("moreMenu").classList.toggle("hidden");
     });
 
     // Close Menus
     function closeMenus(except = "") {
+
         ["notificationMenu", "profileMenu", "moreMenu"].forEach(id => {
+
             if (id !== except) {
                 document.getElementById(id).classList.add("hidden");
             }
@@ -764,6 +863,7 @@
     }
 
     document.addEventListener("click", function (event) {
+
         if (
             !event.target.closest("#notificationMenu") &&
             !event.target.closest("#notificationButton") &&
@@ -785,12 +885,14 @@
 
     // Logout
     function logout() {
+
         if (confirm("Are you sure you want to log out?")) {
             alert("Logout requires an authentication system.");
         }
     }
 
     window.logout = logout;
+
 </script>
 
 </body>

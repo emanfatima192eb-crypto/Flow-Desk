@@ -10,10 +10,10 @@
 
 <body class="bg-gray-100">
 
-<div class="flex gap-5 px-4 pt-4">
+<div class="flex flex-col lg:flex-row gap-5 px-4 pt-4">
 
     <!-- Sidebar -->
-    <aside class="w-64 h-[95vh] ml-4 bg-gray-50 border-r border-gray-300 flex flex-col p-4 shrink-0">
+    <aside class="w-full lg:w-64 h-auto lg:h-[95vh] ml-0 lg:ml-4 bg-gray-50 border-r border-gray-300 flex flex-col p-4 shrink-0">
 
         <!-- Logo Section -->
         <div class="flex items-center justify-between mb-8">
@@ -59,11 +59,11 @@
                 <span class="ml-auto text-xs">24</span>
             </a>
 
-        <a href="./project.html" class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:border hover:border-gray-300 hover:text-blue-600 cursor-pointer">
-    <img src="./Images/folder.svg" alt="" class="w-5 h-5">
-    <span>Project</span>
-    <span class="ml-auto text-xs">9</span>
-</a>
+            <a href="./project.html" class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:border hover:border-gray-300 hover:text-blue-600 cursor-pointer">
+                <img src="./Images/folder.svg" alt="" class="w-5 h-5">
+                <span>Project</span>
+                <span class="ml-auto text-xs">9</span>
+            </a>
 
             <button type="button" class="flex items-center gap-3 p-2 rounded-lg text-gray-500 hover:border hover:border-gray-300 hover:text-blue-600 cursor-pointer">
                 <img src="./Images/inbox.svg" alt="" class="w-5 h-5">
@@ -71,10 +71,10 @@
                 <span class="ml-auto text-xs">3</span>
             </button>
 
-           <a href="./settings.html" class="flex items-center gap-3 p-2 rounded-lg border border-transparent text-gray-500 hover:border-gray-300 hover:text-blue-600 cursor-pointer">
-    <img src="./Images/settings.svg" alt="" class="w-5 h-5">
-    <span>Settings</span>
-</a>
+            <a href="./settings.html" class="flex items-center gap-3 p-2 rounded-lg border border-transparent text-gray-500 hover:border-gray-300 hover:text-blue-600 cursor-pointer">
+                <img src="./Images/settings.svg" alt="" class="w-5 h-5">
+                <span>Settings</span>
+            </a>
 
         </nav>
 
@@ -106,9 +106,9 @@
                     <span class="text-blue-600 font-semibold">AK</span>
                 </div>
 
-                <div class="flex-1">
+                <div class="flex-1 min-w-0">
                     <p class="text-black text-sm font-semibold">Ayesha Khan</p>
-                    <p class="text-gray-400 text-xs">ayesha@ocyber.io</p>
+                    <p class="text-gray-400 text-xs break-all">ayesha@ocyber.io</p>
                 </div>
 
                 <button type="button" class="cursor-pointer">
@@ -126,7 +126,7 @@
         <!-- Top Navbar -->
         <header class="w-full">
 
-            <div class="flex items-center gap-6 py-3">
+            <div class="flex flex-col lg:flex-row lg:items-center gap-4 py-3">
 
                 <div class="flex items-center gap-2 shrink-0">
                     <span class="text-gray-500 font-medium cursor-default">Ocyber Team</span>
@@ -134,9 +134,9 @@
                     <span id="pageTitle" class="text-black font-semibold cursor-default">Board</span>
                 </div>
 
-                <div class="flex items-center gap-2 ml-auto">
+                <div class="flex items-center gap-2 ml-auto flex-wrap w-full lg:w-auto">
 
-                    <div class="flex items-center gap-2 border border-gray-400 rounded-lg bg-white px-3 py-2 w-72">
+                    <div class="flex items-center gap-2 border border-gray-400 rounded-lg bg-white px-3 py-2 w-full lg:w-72">
                         <img src="./Images/search.svg" alt="" class="w-5 h-5 shrink-0">
 
                         <input type="text" id="searchInput"
@@ -173,10 +173,10 @@
         </header>
 
         <!-- Task Details and Right Side Box -->
-        <div class="flex items-start gap-8 pt-8">
+        <div class="flex flex-col lg:flex-row items-start gap-8 pt-8">
 
             <!-- Task Details Section -->
-            <section class="pl-2 flex-1 min-w-0">
+            <section class="pl-2 flex-1 min-w-0 w-full">
 
                 <!-- Back to Board -->
                 <a href="./board.html" class="flex items-center gap-2 text-blue-600 text-sm font-medium mb-6">
@@ -189,7 +189,7 @@
                     FD-12 - Website redesign
                 </p>
 
-                <h1 class="text-2xl font-bold text-black mb-6">
+                <h1 class="text-xl sm:text-2xl font-bold text-black mb-6 break-words">
                     Build Kanban drag and drop
                 </h1>
 
@@ -209,7 +209,7 @@
                 <!-- Checklist -->
                 <div class="mb-7">
 
-                    <div class="flex items-center gap-3 mb-3">
+                    <div class="flex flex-wrap items-center gap-3 mb-3">
                         <h2 class="text-base font-bold text-black">
                             Checklist
                         </h2>
@@ -226,40 +226,40 @@
 
                     <!-- Checklist Item 1 -->
                     <label class="flex items-center gap-3 border-t border-gray-200 py-3 cursor-pointer">
-                        <input type="checkbox" checked class="w-4 h-4 accent-blue-600">
-                        <span class="text-sm text-gray-500 line-through">
+                        <input type="checkbox" checked class="w-4 h-4 accent-blue-600 shrink-0">
+                        <span class="text-sm text-gray-500 line-through break-words">
                             Make task cards draggable
                         </span>
                     </label>
 
                     <!-- Checklist Item 2 -->
                     <label class="flex items-center gap-3 border-t border-gray-200 py-3 cursor-pointer">
-                        <input type="checkbox" checked class="w-4 h-4 accent-blue-600">
-                        <span class="text-sm text-gray-500 line-through">
+                        <input type="checkbox" checked class="w-4 h-4 accent-blue-600 shrink-0">
+                        <span class="text-sm text-gray-500 line-through break-words">
                             Add dragover and drop handlers to columns
                         </span>
                     </label>
 
                     <!-- Checklist Item 3 -->
                     <label class="flex items-center gap-3 border-t border-gray-200 py-3 cursor-pointer">
-                        <input type="checkbox" class="w-4 h-4 accent-blue-600">
-                        <span class="text-sm text-black">
+                        <input type="checkbox" class="w-4 h-4 accent-blue-600 shrink-0">
+                        <span class="text-sm text-black break-words">
                             Update task status after drop
                         </span>
                     </label>
 
                     <!-- Checklist Item 4 -->
                     <label class="flex items-center gap-3 border-t border-gray-200 py-3 cursor-pointer">
-                        <input type="checkbox" class="w-4 h-4 accent-blue-600">
-                        <span class="text-sm text-black">
+                        <input type="checkbox" class="w-4 h-4 accent-blue-600 shrink-0">
+                        <span class="text-sm text-black break-words">
                             Add smooth drag animation
                         </span>
                     </label>
 
                     <!-- Checklist Item 5 -->
                     <label class="flex items-center gap-3 border-t border-gray-200 py-3 cursor-pointer">
-                        <input type="checkbox" class="w-4 h-4 accent-blue-600">
-                        <span class="text-sm text-black">
+                        <input type="checkbox" class="w-4 h-4 accent-blue-600 shrink-0">
+                        <span class="text-sm text-black break-words">
                             Test drag and drop functionality
                         </span>
                     </label>
@@ -280,8 +280,8 @@
                             <span class="text-white text-xs font-semibold">UL</span>
                         </div>
 
-                        <div class="flex-1">
-                            <div class="flex items-center gap-3 mb-1">
+                        <div class="flex-1 min-w-0">
+                            <div class="flex flex-wrap items-center gap-3 mb-1">
                                 <span class="text-sm font-semibold text-black">
                                     Usama Liaqat
                                 </span>
@@ -291,7 +291,7 @@
                                 </span>
                             </div>
 
-                            <p class="text-sm text-gray-500 leading-6">
+                            <p class="text-sm text-gray-500 leading-6 break-words">
                                 The drag and drop functionality is coming together.
                                 We should also make sure the cards move smoothly
                                 between columns.
@@ -307,8 +307,8 @@
                             <span class="text-white text-xs font-semibold">HA</span>
                         </div>
 
-                        <div class="flex-1">
-                            <div class="flex items-center gap-3 mb-1">
+                        <div class="flex-1 min-w-0">
+                            <div class="flex flex-wrap items-center gap-3 mb-1">
                                 <span class="text-sm font-semibold text-black">
                                     Hassan Adeel
                                 </span>
@@ -318,7 +318,7 @@
                                 </span>
                             </div>
 
-                            <p class="text-sm text-gray-500 leading-6">
+                            <p class="text-sm text-gray-500 leading-6 break-words">
                                 I have completed the initial setup. We can now
                                 work on testing the drag and drop handlers.
                             </p>
@@ -333,7 +333,7 @@
                             <span class="text-blue-700 text-xs font-semibold">AK</span>
                         </div>
 
-                        <div class="flex-1">
+                        <div class="flex-1 min-w-0">
 
                             <textarea id="commentInput"
                                 rows="3"
@@ -357,7 +357,7 @@
             </section>
 
             <!-- Right Side Details Box -->
-            <aside class="w-72 shrink-0 bg-gray-100 border border-gray-300 rounded-lg p-5">
+            <aside class="w-full lg:w-72 shrink-0 bg-gray-100 border border-gray-300 rounded-lg p-5">
 
                 <!-- Status -->
                 <p class="text-sm text-gray-500 mb-2">Status</p>
@@ -376,15 +376,15 @@
                 </div>
 
                 <div class="flex items-center gap-3 mb-3">
-                    <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-blue-700 text-xs font-semibold">
+                    <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-blue-700 text-xs font-semibold shrink-0">
                         AK
                     </div>
-                    
+
                     <span class="text-sm text-black">Ayesha Khan</span>
                 </div>
 
                 <div class="flex items-center gap-3 mb-5">
-                    <div class="w-8 h-8 rounded-full bg-black flex items-center justify-center text-white text-xs font-semibold">
+                    <div class="w-8 h-8 rounded-full bg-black flex items-center justify-center text-white text-xs font-semibold shrink-0">
                         HA
                     </div>
                     <span class="text-sm text-black">Hassan Adeel</span>
@@ -398,8 +398,7 @@
                 <button type="button" class="bg-red-600 text-white text-xs font-medium rounded px-4 py-1.5 mb-5">
                     High
                 </button>
-                    
-                
+
                 <!-- Created, Due Date and Estimate -->
                 <div class="grid grid-cols-2 gap-y-5">
 
@@ -421,9 +420,9 @@
                 </div>
 
             </aside>
-                 
-   </div>
- 
+
+        </div>
+
         <script>
 
             // Checklist Progress
@@ -492,10 +491,10 @@
                     '<span class="text-blue-700 text-xs font-semibold">AK</span>';
 
                 const content = document.createElement("div");
-                content.className = "flex-1";
+                content.className = "flex-1 min-w-0";
 
                 const heading = document.createElement("div");
-                heading.className = "flex items-center gap-3 mb-1";
+                heading.className = "flex flex-wrap items-center gap-3 mb-1";
 
                 heading.innerHTML =
                     '<span class="text-sm font-semibold text-black">Ayesha Khan</span>' +
@@ -503,7 +502,7 @@
 
                 const paragraph = document.createElement("p");
                 paragraph.className =
-                    "text-sm text-gray-500 leading-6";
+                    "text-sm text-gray-500 leading-6 break-words";
 
                 paragraph.textContent = comment;
 
@@ -516,13 +515,11 @@
                 document.getElementById("newComments").appendChild(commentBox);
 
                 input.value = "";
-              
+
             }
 
         </script>
-        
-      
-                 
+
     </main>
 
 </div>
